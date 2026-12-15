@@ -1,0 +1,5198 @@
+{
+ "meta": {
+  "count": 16,
+  "note": "Real OpenAlex records (2026-12-15) plus synthetic WSYNTH1-3 test variants"
+ },
+ "results": [
+  {
+   "id": "https://openalex.org/W7241974946",
+   "doi": "https://doi.org/10.5281/zenodo.24709030",
+   "title": "ComputationalPhysiology/simcardemsx: v0.5.0",
+   "publication_date": "2026-12-01",
+   "type": "software",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.5281/zenodo.24709030",
+    "source": {
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": {
+    "What's": [
+     0
+    ],
+    "Changed": [
+     1
+    ],
+    "The": [
+     2
+    ],
+    "pulled-back": [
+     3
+    ],
+    "conductivity:": [
+     4
+    ],
+    "EP": [
+     5
+    ],
+    "diffuses": [
+     6
+    ],
+    "with": [
+     7
+    ],
+    "J": [
+     8
+    ],
+    "F⁻¹": [
+     9
+    ],
+    "M": [
+     10
+    ],
+    "F⁻ᵀ": [
+     11
+    ],
+    "of": [
+     12
+    ],
+    "the": [
+     13,
+     26,
+     43
+    ],
+    "mechanics'": [
+     14
+    ],
+    "displacement": [
+     15
+    ],
+    "by": [
+     16,
+     33,
+     47
+    ],
+    "@finsberg": [
+     17,
+     34,
+     48
+    ],
+    "in": [
+     18,
+     35,
+     49
+    ],
+    "https://github.com/ComputationalPhysiology/simcardemsx/pull/35": [
+     19
+    ],
+    "fix:": [
+     20
+    ],
+    "take": [
+     21
+    ],
+    "pulse's": [
+     22
+    ],
+    "cavity": [
+     23,
+     44
+    ],
+    "volume": [
+     24,
+     45
+    ],
+    "as": [
+     25
+    ],
+    "global": [
+     27
+    ],
+    "one,": [
+     28
+    ],
+    "without": [
+     29
+    ],
+    "summing": [
+     30
+    ],
+    "it": [
+     31
+    ],
+    "again": [
+     32
+    ],
+    "https://github.com/ComputationalPhysiology/simcardemsx/pull/36": [
+     36
+    ],
+    "build:": [
+     37
+    ],
+    "require": [
+     38
+    ],
+    "fenicsx-pulse": [
+     39
+    ],
+    "0.14.0,": [
+     40
+    ],
+    "which": [
+     41
+    ],
+    "sums": [
+     42
+    ],
+    "itself": [
+     46
+    ],
+    "https://github.com/ComputationalPhysiology/simcardemsx/pull/38": [
+     50
+    ],
+    "Full": [
+     51
+    ],
+    "Changelog:": [
+     52
+    ],
+    "https://github.com/ComputationalPhysiology/simcardemsx/compare/v0.4.1...v0.5.0": [
+     53
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W7220964470",
+   "doi": "https://doi.org/10.5281/zenodo.23211339",
+   "title": "Data for used in Chapter 1 from Simula Springer Brief - Simber project",
+   "publication_date": "2026-10-07",
+   "type": "dataset",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.5281/zenodo.23211339",
+    "source": {
+     "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": null
+  },
+  {
+   "id": "https://openalex.org/W7167485143",
+   "doi": "https://doi.org/10.1007/978-3-032-28826-4_7",
+   "title": "Statistical Atlas-Based Surrogate Model of Biventricular Wall Mechanics",
+   "publication_date": "2026-07-07",
+   "type": "book-chapter",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1007/978-3-032-28826-4_7",
+    "source": {
+     "display_name": "Simula SpringerBriefs on computing"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-28826-4_7.pdf"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5120145336",
+      "display_name": "Raksha S. Konanur",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5122524437",
+      "display_name": "Alejandra Robles",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5072115002",
+      "display_name": "Anna Qi",
+      "orcid": "https://orcid.org/0000-0003-2974-740X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5037755067",
+      "display_name": "Joakim Sundnes",
+      "orcid": "https://orcid.org/0000-0002-1890-7722"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5033811596",
+      "display_name": "Andrew D. McCulloch",
+      "orcid": "https://orcid.org/0000-0002-1708-5675"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": {
+    "Here": [
+     0
+    ],
+    "we": [
+     1
+    ],
+    "use": [
+     2
+    ],
+    "a": [
+     3,
+     47,
+     74,
+     78,
+     111,
+     155
+    ],
+    "statistical": [
+     4
+    ],
+    "atlas": [
+     5,
+     65
+    ],
+    "of": [
+     6,
+     31,
+     51,
+     87,
+     118,
+     144
+    ],
+    "end-diastolic": [
+     7
+    ],
+    "(ED)": [
+     8
+    ],
+    "and": [
+     9,
+     46,
+     57,
+     66,
+     92,
+     95,
+     100
+    ],
+    "end-systolic": [
+     10
+    ],
+    "(ES)": [
+     11
+    ],
+    "biventricular": [
+     12
+    ],
+    "shapes": [
+     13,
+     127
+    ],
+    "–": [
+     14
+    ],
+    "previously": [
+     15
+    ],
+    "derived": [
+     16
+    ],
+    "from": [
+     17
+    ],
+    "the": [
+     18,
+     38,
+     63,
+     67,
+     88,
+     107,
+     134
+    ],
+    "UK": [
+     19
+    ],
+    "Biobank": [
+     20
+    ],
+    "imaging": [
+     21
+    ],
+    "substudy": [
+     22
+    ],
+    "–to": [
+     23
+    ],
+    "generate": [
+     24
+    ],
+    "meshes": [
+     25
+    ],
+    "for": [
+     26,
+     42,
+     159
+    ],
+    "finite": [
+     27,
+     151
+    ],
+    "element": [
+     28,
+     152
+    ],
+    "(FE)": [
+     29
+    ],
+    "simulations": [
+     30
+    ],
+    "ventricular": [
+     32,
+     90,
+     96,
+     145
+    ],
+    "wall": [
+     33,
+     146
+    ],
+    "mechanics.": [
+     34
+    ],
+    "The": [
+     35,
+     81
+    ],
+    "models": [
+     36
+    ],
+    "used": [
+     37,
+     71
+    ],
+    "Holzapfel–Ogden": [
+     39
+    ],
+    "constitutive": [
+     40
+    ],
+    "law": [
+     41
+    ],
+    "passive": [
+     43
+    ],
+    "material": [
+     44,
+     93
+    ],
+    "properties": [
+     45
+    ],
+    "time-varying": [
+     48
+    ],
+    "elastance": [
+     49
+    ],
+    "model": [
+     50,
+     109
+    ],
+    "systolic": [
+     52
+    ],
+    "tension": [
+     53
+    ],
+    "development.": [
+     54
+    ],
+    "Simulated": [
+     55
+    ],
+    "ED": [
+     56,
+     99
+    ],
+    "ES": [
+     58
+    ],
+    "deformations": [
+     59
+    ],
+    "were": [
+     60,
+     70
+    ],
+    "projected": [
+     61
+    ],
+    "onto": [
+     62
+    ],
+    "shape": [
+     64,
+     85
+    ],
+    "principal": [
+     68
+    ],
+    "components": [
+     69
+    ],
+    "to": [
+     72,
+     133
+    ],
+    "train": [
+     73
+    ],
+    "multi-layer": [
+     75
+    ],
+    "perceptron": [
+     76
+    ],
+    "as": [
+     77
+    ],
+    "surrogate": [
+     79,
+     108
+    ],
+    "model.": [
+     80
+    ],
+    "input": [
+     82
+    ],
+    "layer": [
+     83
+    ],
+    "included": [
+     84
+    ],
+    "modes": [
+     86
+    ],
+    "unloaded": [
+     89
+    ],
+    "geometry,": [
+     91
+    ],
+    "parameters": [
+     94
+    ],
+    "pressures": [
+     97
+    ],
+    "at": [
+     98
+    ],
+    "ES.": [
+     101
+    ],
+    "After": [
+     102
+    ],
+    "training": [
+     103
+    ],
+    "with": [
+     104,
+     124
+    ],
+    "444": [
+     105
+    ],
+    "simulations,": [
+     106
+    ],
+    "achieved": [
+     110
+    ],
+    "mean": [
+     112
+    ],
+    "square": [
+     113
+    ],
+    "error": [
+     114
+    ],
+    "in": [
+     115
+    ],
+    "predicted": [
+     116
+    ],
+    "displacements": [
+     117
+    ],
+    "<": [
+     119
+    ],
+    "2": [
+     120
+    ],
+    "mmand": [
+     121
+    ],
+    "volumetric": [
+     122
+    ],
+    "overlaps": [
+     123
+    ],
+    "FE-predicted": [
+     125
+    ],
+    "deformed": [
+     126
+    ],
+    ">": [
+     128
+    ],
+    "97%,": [
+     129
+    ],
+    "demonstrating": [
+     130
+    ],
+    "good": [
+     131
+    ],
+    "fidelity": [
+     132
+    ],
+    "simulated": [
+     135
+    ],
+    "ground": [
+     136
+    ],
+    "truth.": [
+     137
+    ],
+    "This": [
+     138
+    ],
+    "approach": [
+     139
+    ],
+    "may": [
+     140
+    ],
+    "enable": [
+     141
+    ],
+    "accurate": [
+     142
+    ],
+    "prediction": [
+     143
+    ],
+    "mechanics": [
+     147
+    ],
+    "without": [
+     148
+    ],
+    "computationally": [
+     149
+    ],
+    "expensive": [
+     150
+    ],
+    "analysis,": [
+     153
+    ],
+    "offering": [
+     154
+    ],
+    "more": [
+     156
+    ],
+    "feasible": [
+     157
+    ],
+    "method": [
+     158
+    ],
+    "rapid,": [
+     160
+    ],
+    "subject-specific": [
+     161
+    ],
+    "cardiac": [
+     162
+    ],
+    "modeling.": [
+     163
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W7160990754",
+   "doi": "https://doi.org/10.64898/2026.05.11.722965",
+   "title": "Drug Proarrhythmic Evaluation in a High Throughput Cardiac New Approach Methodology",
+   "publication_date": "2026-05-13",
+   "type": "preprint",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.64898/2026.05.11.722965",
+    "source": {
+     "display_name": "bioRxiv (Cold Spring Harbor Laboratory)"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5060660907",
+      "display_name": "Verena Charwat",
+      "orcid": "https://orcid.org/0000-0002-2222-3702"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5070783510",
+      "display_name": "Adrian Ramirez",
+      "orcid": "https://orcid.org/0000-0003-1680-4997"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5040424903",
+      "display_name": "Karoline Horgmo Jæger",
+      "orcid": "https://orcid.org/0000-0003-4234-9094"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5042344597",
+      "display_name": "Brennan Kandalaft",
+      "orcid": "https://orcid.org/0000-0002-3509-4962"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5062179566",
+      "display_name": "Brian A. Siemons",
+      "orcid": "https://orcid.org/0009-0009-6075-9653"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5016700859",
+      "display_name": "Aslak Tveito",
+      "orcid": "https://orcid.org/0000-0003-2362-146X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073133450",
+      "display_name": "Kevin E. Healy",
+      "orcid": "https://orcid.org/0000-0002-8524-3671"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": {
+    "Background": [
+     0
+    ],
+    "and": [
+     1,
+     23,
+     95,
+     159,
+     206,
+     217,
+     231,
+     307,
+     327,
+     336
+    ],
+    "Purpose:": [
+     2
+    ],
+    "Cardiotoxicity": [
+     3
+    ],
+    "is": [
+     4
+    ],
+    "a": [
+     5,
+     66,
+     69,
+     129,
+     190,
+     209
+    ],
+    "major": [
+     6
+    ],
+    "cause": [
+     7
+    ],
+    "for": [
+     8,
+     19,
+     144,
+     226,
+     325,
+     330
+    ],
+    "drug": [
+     9,
+     13,
+     36,
+     61,
+     89,
+     142,
+     204
+    ],
+    "failure": [
+     10
+    ],
+    "throughout": [
+     11
+    ],
+    "the": [
+     12,
+     32,
+     55,
+     93,
+     113,
+     135,
+     229,
+     232,
+     247,
+     270,
+     314
+    ],
+    "development": [
+     14,
+     62
+    ],
+    "process,": [
+     15
+    ],
+    "with": [
+     16,
+     177,
+     239,
+     258,
+     286,
+     303
+    ],
+    "particular": [
+     17
+    ],
+    "concern": [
+     18
+    ],
+    "action": [
+     20,
+     252,
+     260
+    ],
+    "potential": [
+     21,
+     225,
+     253,
+     261
+    ],
+    "prolongation": [
+     22,
+     256,
+     281,
+     335
+    ],
+    "arrhythmia.": [
+     24
+    ],
+    "Hence,": [
+     25
+    ],
+    "such": [
+     26
+    ],
+    "liabilities": [
+     27
+    ],
+    "are": [
+     28
+    ],
+    "heavily": [
+     29
+    ],
+    "considered": [
+     30
+    ],
+    "during": [
+     31
+    ],
+    "early": [
+     33,
+     53,
+     263
+    ],
+    "phases": [
+     34
+    ],
+    "of": [
+     35,
+     75,
+     98,
+     125,
+     151,
+     193,
+     223,
+     228,
+     242,
+     276,
+     300,
+     333
+    ],
+    "design": [
+     37
+    ],
+    "to": [
+     38,
+     133,
+     186,
+     196,
+     212,
+     344
+    ],
+    "prevent": [
+     39
+    ],
+    "dangerous": [
+     40
+    ],
+    "compounds": [
+     41,
+     127,
+     154,
+     250,
+     278
+    ],
+    "from": [
+     42,
+     79
+    ],
+    "progressing.": [
+     43
+    ],
+    "New": [
+     44
+    ],
+    "approach": [
+     45
+    ],
+    "methodologies": [
+     46
+    ],
+    "(NAMs)": [
+     47
+    ],
+    "that": [
+     48,
+     182
+    ],
+    "efficiently": [
+     49
+    ],
+    "examine": [
+     50
+    ],
+    "this": [
+     51
+    ],
+    "risk": [
+     52,
+     249,
+     272
+    ],
+    "in": [
+     54,
+     138,
+     165,
+     179,
+     233,
+     284,
+     317
+    ],
+    "discovery": [
+     56
+    ],
+    "pipeline": [
+     57,
+     181
+    ],
+    "should": [
+     58
+    ],
+    "help": [
+     59
+    ],
+    "streamline": [
+     60
+    ],
+    "programs.": [
+     63
+    ],
+    "We": [
+     64,
+     103,
+     147,
+     219
+    ],
+    "developed": [
+     65
+    ],
+    "cardiac": [
+     67,
+     76,
+     100,
+     322
+    ],
+    "NAM,": [
+     68
+    ],
+    "384-well": [
+     70,
+     118
+    ],
+    "open": [
+     71,
+     119
+    ],
+    "bath": [
+     72,
+     120
+    ],
+    "platform": [
+     73,
+     122
+    ],
+    "consisting": [
+     74
+    ],
+    "tissue": [
+     77
+    ],
+    "derived": [
+     78
+    ],
+    "human": [
+     80
+    ],
+    "induced": [
+     81
+    ],
+    "pluripotent": [
+     82
+    ],
+    "stem": [
+     83
+    ],
+    "cell": [
+     84
+    ],
+    "(hiPSC)-derived": [
+     85
+    ],
+    "cardiomyocytes,": [
+     86
+    ],
+    "enabling": [
+     87,
+     131
+    ],
+    "high-throughput": [
+     88,
+     121
+    ],
+    "screening": [
+     90,
+     329
+    ],
+    "while": [
+     91,
+     288
+    ],
+    "maintaining": [
+     92
+    ],
+    "structural": [
+     94
+    ],
+    "functional": [
+     96
+    ],
+    "complexity": [
+     97
+    ],
+    "3D": [
+     99,
+     114,
+     346
+    ],
+    "micromuscles.": [
+     101
+    ],
+    "Methods:": [
+     102
+    ],
+    "dramatically": [
+     104
+    ],
+    "increased": [
+     105,
+     341
+    ],
+    "throughput": [
+     106,
+     342
+    ],
+    "without": [
+     107
+    ],
+    "compromising": [
+     108
+    ],
+    "physiological": [
+     109
+    ],
+    "relevance": [
+     110
+    ],
+    "provided": [
+     111,
+     310
+    ],
+    "by": [
+     112
+    ],
+    "micromuscle": [
+     115,
+     347
+    ],
+    "structure.": [
+     116
+    ],
+    "Our": [
+     117
+    ],
+    "allowed": [
+     123,
+     324
+    ],
+    "evaluation": [
+     124
+    ],
+    "multiple": [
+     126
+    ],
+    "at": [
+     128,
+     339
+    ],
+    "time,": [
+     130
+    ],
+    "us": [
+     132
+    ],
+    "study": [
+     134
+    ],
+    "CiPA": [
+     136
+    ],
+    "(comprehensive": [
+     137
+    ],
+    "vitro": [
+     139
+    ],
+    "proarrhythmia": [
+     140,
+     145
+    ],
+    "assay)": [
+     141
+    ],
+    "panel": [
+     143
+    ],
+    "screening.": [
+     146
+    ],
+    "obtained": [
+     148
+    ],
+    "phenotypic": [
+     149,
+     184
+    ],
+    "fingerprints": [
+     150
+    ],
+    "all": [
+     152
+    ],
+    "28": [
+     153
+    ],
+    "(9": [
+     155
+    ],
+    "low,": [
+     156
+    ],
+    "11": [
+     157,
+     277
+    ],
+    "intermediate,": [
+     158
+    ],
+    "8": [
+     160
+    ],
+    "high": [
+     161,
+     248
+    ],
+    "arrhythmia": [
+     162
+    ],
+    "risk;": [
+     163
+    ],
+    "https://cipaproject.org)": [
+     164
+    ],
+    "dose-escalation": [
+     166
+    ],
+    "studies": [
+     167
+    ],
+    "around": [
+     168
+    ],
+    "their": [
+     169
+    ],
+    "respective": [
+     170
+    ],
+    "clinical": [
+     171
+    ],
+    "concentrations.": [
+     172
+    ],
+    "The": [
+     173
+    ],
+    "analysis": [
+     174,
+     302
+    ],
+    "was": [
+     175
+    ],
+    "augmented": [
+     176
+    ],
+    "an": [
+     178
+    ],
+    "silico": [
+     180,
+     234
+    ],
+    "used": [
+     183
+    ],
+    "biomarkers": [
+     185
+    ],
+    "invert": [
+     187
+    ],
+    "data": [
+     188
+    ],
+    "into": [
+     189,
+     313
+    ],
+    "mathematical": [
+     191
+    ],
+    "model": [
+     192,
+     211,
+     235
+    ],
+    "cellular": [
+     194
+    ],
+    "currents": [
+     195
+    ],
+    "infer": [
+     197
+    ],
+    "which": [
+     198
+    ],
+    "ion": [
+     199
+    ],
+    "channels": [
+     200
+    ],
+    "were": [
+     201,
+     237
+    ],
+    "affected": [
+     202
+    ],
+    "upon": [
+     203
+    ],
+    "exposure,": [
+     205
+    ],
+    "then": [
+     207
+    ],
+    "trained": [
+     208
+    ],
+    "ML": [
+     210,
+     308
+    ],
+    "predict": [
+     213
+    ],
+    "channel": [
+     214,
+     244
+    ],
+    "block.": [
+     215,
+     245
+    ],
+    "Results": [
+     216
+    ],
+    "Conclusions:": [
+     218
+    ],
+    "found": [
+     220
+    ],
+    "accurate": [
+     221
+    ],
+    "detection": [
+     222
+    ],
+    "arrhythmic": [
+     224
+    ],
+    "most": [
+     227
+    ],
+    "compounds,": [
+     230
+    ],
+    "inversions": [
+     236
+    ],
+    "consistent": [
+     238
+    ],
+    "published": [
+     240
+    ],
+    "values": [
+     241
+    ],
+    "compound": [
+     243
+    ],
+    "All": [
+     246
+    ],
+    "showed": [
+     251,
+     291
+    ],
+    "duration": [
+     254
+    ],
+    "(APD)": [
+     255
+    ],
+    "coupled": [
+     257
+    ],
+    "either": [
+     259,
+     292
+    ],
+    "abnormalities,": [
+     262
+    ],
+    "afterdepolarizations": [
+     264
+    ],
+    "(EADs),": [
+     265
+    ],
+    "or": [
+     266,
+     283,
+     295
+    ],
+    "beat": [
+     267,
+     293,
+     296
+    ],
+    "cessation.": [
+     268
+    ],
+    "For": [
+     269
+    ],
+    "intermediate": [
+     271
+    ],
+    "group,": [
+     273
+    ],
+    "9": [
+     274
+    ],
+    "out": [
+     275
+    ],
+    "caused": [
+     279
+    ],
+    "APD": [
+     280,
+     301,
+     318,
+     334
+    ],
+    "alone": [
+     282
+    ],
+    "combination": [
+     285
+    ],
+    "EADs": [
+     287
+    ],
+    "2": [
+     289
+    ],
+    "others": [
+     290
+    ],
+    "cessation": [
+     294
+    ],
+    "rate": [
+     297
+    ],
+    "change.": [
+     298
+    ],
+    "Augmentation": [
+     299
+    ],
+    "detailed": [
+     304
+    ],
+    "biophysical": [
+     305
+    ],
+    "modeling": [
+     306
+    ],
+    "tools": [
+     309
+    ],
+    "meaningful": [
+     311
+    ],
+    "insight": [
+     312
+    ],
+    "mechanisms": [
+     315
+    ],
+    "involved": [
+     316
+    ],
+    "changes.": [
+     319
+    ],
+    "Overall,": [
+     320
+    ],
+    "our": [
+     321
+    ],
+    "NAM": [
+     323
+    ],
+    "fast": [
+     326
+    ],
+    "relevant": [
+     328
+    ],
+    "mechanistic": [
+     331
+    ],
+    "understanding": [
+     332
+    ],
+    "proarrhythmic": [
+     337
+    ],
+    "activity,": [
+     338
+    ],
+    "massively": [
+     340
+    ],
+    "compared": [
+     343
+    ],
+    "other": [
+     345
+    ],
+    "models.": [
+     348
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W7155361130",
+   "doi": "https://doi.org/10.1126/science.ads9412",
+   "title": "Mechanical load inhibits cancer growth in mouse and human hearts",
+   "publication_date": "2026-04-23",
+   "type": "article",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1126/science.ads9412",
+    "source": {
+     "display_name": "Science"
+    }
+   },
+   "best_oa_location": null,
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5007988989",
+      "display_name": "Giulio Ciucci",
+      "orcid": "https://orcid.org/0009-0000-0344-2718"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5001260256",
+      "display_name": "Daniela Lorizio",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5134402311",
+      "display_name": "Nicoletta Bartoloni",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5047084538",
+      "display_name": "Mauricio Budini",
+      "orcid": "https://orcid.org/0000-0003-1821-291X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5043540285",
+      "display_name": "Andrea Colliva",
+      "orcid": "https://orcid.org/0009-0001-4378-6248"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5046467955",
+      "display_name": "Simone Vodret",
+      "orcid": "https://orcid.org/0000-0003-1627-4404"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5065907403",
+      "display_name": "Anh-Vu Nguyen",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5124327559",
+      "display_name": "Lorenzo Ciacci",
+      "orcid": "https://orcid.org/0009-0008-4975-167X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089907028",
+      "display_name": "Bernhard Texler",
+      "orcid": "https://orcid.org/0000-0001-5563-5618"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5046933414",
+      "display_name": "Benno Cardini",
+      "orcid": "https://orcid.org/0000-0003-0103-1717"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5003601808",
+      "display_name": "Rupert Oberhuber",
+      "orcid": "https://orcid.org/0000-0003-2752-2557"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5134421349",
+      "display_name": "Sofia Bindelli",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5134378424",
+      "display_name": "Ilaria Luciana Carlotta Del Giudice",
+      "orcid": "https://orcid.org/0009-0001-5612-5625"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5030764152",
+      "display_name": "Roman Vuerich",
+      "orcid": "https://orcid.org/0000-0002-5519-248X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5081674317",
+      "display_name": "Francesco Riccitelli",
+      "orcid": "https://orcid.org/0009-0008-8141-4681"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5042500997",
+      "display_name": "Elena Zago",
+      "orcid": "https://orcid.org/0009-0002-7831-9903"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5064628212",
+      "display_name": "Mattia Chiesa",
+      "orcid": "https://orcid.org/0000-0001-7427-9954"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5079534687",
+      "display_name": "Gianluca Lorenzo Perrucci",
+      "orcid": "https://orcid.org/0000-0002-4758-6040"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5044812537",
+      "display_name": "Rossana Bussani",
+      "orcid": "https://orcid.org/0000-0001-8241-9726"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5103982654",
+      "display_name": "Furio Silvestri",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5047678864",
+      "display_name": "Manuel Maglione",
+      "orcid": "https://orcid.org/0000-0003-1479-6129"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5064805458",
+      "display_name": "Gaetano Ivan Dellino",
+      "orcid": "https://orcid.org/0000-0002-8673-4560"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5024753725",
+      "display_name": "Gianfranco Sinagra",
+      "orcid": "https://orcid.org/0000-0003-2700-8478"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5038230299",
+      "display_name": "Mauro Giacca",
+      "orcid": "https://orcid.org/0000-0003-2927-7225"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5011450375",
+      "display_name": "Thomas Eschenhagen",
+      "orcid": "https://orcid.org/0000-0003-1750-1170"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5034394063",
+      "display_name": "Paolo Golino",
+      "orcid": "https://orcid.org/0000-0002-3590-6983"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5061735743",
+      "display_name": "Giulio Pompilio",
+      "orcid": "https://orcid.org/0000-0003-2581-5735"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5057101865",
+      "display_name": "Pier Giuseppe Pelicci",
+      "orcid": "https://orcid.org/0000-0002-5076-2316"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5087771861",
+      "display_name": "Laura Andolfi",
+      "orcid": "https://orcid.org/0000-0001-6380-6747"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5008667766",
+      "display_name": "Maurizio Pinamonti",
+      "orcid": "https://orcid.org/0000-0002-9277-9378"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5061578736",
+      "display_name": "Matteo Dal Ferro",
+      "orcid": "https://orcid.org/0000-0002-2310-0448"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5090070475",
+      "display_name": "Francesco S. Loffredo",
+      "orcid": "https://orcid.org/0000-0001-5911-780X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5022450686",
+      "display_name": "Serena Zacchigna",
+      "orcid": "https://orcid.org/0000-0001-6705-3076"
+     }
+    }
+   ],
+   "cited_by_count": 27,
+   "abstract_inverted_index": {
+    "The": [
+     0
+    ],
+    "heart": [
+     1,
+     52,
+     102
+    ],
+    "rarely": [
+     2
+    ],
+    "develops": [
+     3
+    ],
+    "cancer,": [
+     4
+    ],
+    "and,": [
+     5
+    ],
+    "at": [
+     6,
+     84
+    ],
+    "the": [
+     7,
+     37,
+     64,
+     101
+    ],
+    "same": [
+     8
+    ],
+    "time,": [
+     9
+    ],
+    "it": [
+     10
+    ],
+    "lacks": [
+     11
+    ],
+    "regenerative": [
+     12
+    ],
+    "capacity,": [
+     13
+    ],
+    "as": [
+     14,
+     90
+    ],
+    "cardiomyocytes": [
+     15
+    ],
+    "stop": [
+     16
+    ],
+    "proliferating": [
+     17
+    ],
+    "after": [
+     18
+    ],
+    "birth.": [
+     19
+    ],
+    "This": [
+     20
+    ],
+    "suggests": [
+     21
+    ],
+    "that": [
+     22,
+     56
+    ],
+    "mechanisms": [
+     23
+    ],
+    "limiting": [
+     24
+    ],
+    "cardiac": [
+     25,
+     70
+    ],
+    "regeneration": [
+     26
+    ],
+    "may": [
+     27
+    ],
+    "also": [
+     28
+    ],
+    "protect": [
+     29,
+     100
+    ],
+    "against": [
+     30
+    ],
+    "cancer.": [
+     31
+    ],
+    "In": [
+     32
+    ],
+    "this": [
+     33
+    ],
+    "work,": [
+     34
+    ],
+    "we": [
+     35
+    ],
+    "investigated": [
+     36
+    ],
+    "role": [
+     38
+    ],
+    "of": [
+     39,
+     68
+    ],
+    "mechanical": [
+     40,
+     57,
+     98,
+     114
+    ],
+    "load": [
+     41,
+     58
+    ],
+    "and": [
+     42,
+     48,
+     76,
+     105
+    ],
+    "used": [
+     43
+    ],
+    "in": [
+     44,
+     63
+    ],
+    "vivo": [
+     45,
+     50
+    ],
+    "cancer": [
+     46,
+     60,
+     104,
+     110
+    ],
+    "models": [
+     47
+    ],
+    "ex": [
+     49
+    ],
+    "engineered": [
+     51
+    ],
+    "tissues": [
+     53
+    ],
+    "to": [
+     54
+    ],
+    "show": [
+     55
+    ],
+    "reduces": [
+     59
+    ],
+    "cell": [
+     61
+    ],
+    "proliferation": [
+     62
+    ],
+    "myocardium.": [
+     65
+    ],
+    "Spatial": [
+     66
+    ],
+    "transcriptomics": [
+     67
+    ],
+    "human": [
+     69
+    ],
+    "metastases": [
+     71
+    ],
+    "revealed": [
+     72
+    ],
+    "decreased": [
+     73
+    ],
+    "histone": [
+     74
+    ],
+    "methylation": [
+     75
+    ],
+    "chromatin": [
+     77,
+     82
+    ],
+    "compaction.": [
+     78
+    ],
+    "These": [
+     79
+    ],
+    "changes": [
+     80
+    ],
+    "affect": [
+     81
+    ],
+    "accessibility": [
+     83
+    ],
+    "proliferation-related": [
+     85
+    ],
+    "loci,": [
+     86
+    ],
+    "with": [
+     87
+    ],
+    "Nesprin-2": [
+     88
+    ],
+    "identified": [
+     89
+    ],
+    "a": [
+     91
+    ],
+    "key": [
+     92
+    ],
+    "mechanosensor.": [
+     93
+    ],
+    "Our": [
+     94
+    ],
+    "results": [
+     95
+    ],
+    "uncover": [
+     96
+    ],
+    "how": [
+     97
+    ],
+    "forces": [
+     99
+    ],
+    "from": [
+     103
+    ],
+    "suggest": [
+     106
+    ],
+    "potential": [
+     107
+    ],
+    "strategies": [
+     108
+    ],
+    "for": [
+     109
+    ],
+    "therapy": [
+     111
+    ],
+    "based": [
+     112
+    ],
+    "on": [
+     113
+    ],
+    "stimulation.": [
+     115
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W7133195663",
+   "doi": "https://doi.org/10.1007/978-3-032-17396-6",
+   "title": "The FEniCS Project",
+   "publication_date": "2026-01-01",
+   "type": "book",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1007/978-3-032-17396-6",
+    "source": {
+     "display_name": "Simula SpringerBriefs on computing"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-17396-6.pdf"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5035678454",
+      "display_name": "Jørgen S. Dokken",
+      "orcid": "https://orcid.org/0000-0001-6489-8858"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5078354285",
+      "display_name": "Jack Hale",
+      "orcid": "https://orcid.org/0000-0001-7216-861X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5050052245",
+      "display_name": "Marie Elisabeth Rognes",
+      "orcid": "https://orcid.org/0000-0002-6872-3710"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5029535233",
+      "display_name": "Matthew W. Scroggs",
+      "orcid": "https://orcid.org/0000-0002-4658-2443"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": {
+    "Open": [
+     0
+    ],
+    "Access,": [
+     1
+    ],
+    "briefs,": [
+     2
+    ],
+    "proceedings": [
+     3
+    ],
+    "on": [
+     4
+    ],
+    "FEniCS": [
+     5
+    ],
+    "project,": [
+     6
+    ],
+    "finite": [
+     7
+    ],
+    "element": [
+     8
+    ],
+    "methods,": [
+     9
+    ],
+    "partial": [
+     10
+    ],
+    "differential": [
+     11
+    ],
+    "equations,": [
+     12
+    ],
+    "open": [
+     13
+    ],
+    "source": [
+     14
+    ],
+    "software,": [
+     15
+    ],
+    "modelling": [
+     16
+    ],
+    "and": [
+     17
+    ],
+    "simulation.": [
+     18
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W4410218915",
+   "doi": "https://doi.org/10.1016/j.vascn.2025.107637",
+   "title": "Cardiac 3D electromechanical tissue simulations for cardiac safety analysis",
+   "publication_date": "2025-05-01",
+   "type": "conference-abstract",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1016/j.vascn.2025.107637",
+    "source": {
+     "display_name": "Journal of Pharmacological and Toxicological Methods"
+    }
+   },
+   "best_oa_location": null,
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5087334968",
+      "display_name": "Jordi Llopis‐Lorente",
+      "orcid": "https://orcid.org/0000-0002-3958-8062"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5068185413",
+      "display_name": "Ilse van Herck",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5041657451",
+      "display_name": "María Teresa Mora",
+      "orcid": "https://orcid.org/0000-0002-8069-2486"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5110600940",
+      "display_name": "Cécile Daversin",
+      "orcid": "https://orcid.org/0000-0001-6247-9940"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5035678454",
+      "display_name": "Jørgen S. Dokken",
+      "orcid": "https://orcid.org/0000-0001-6489-8858"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5063676325",
+      "display_name": "Javier Sáiz",
+      "orcid": "https://orcid.org/0000-0002-9850-0825"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5003483167",
+      "display_name": "Hermenegild Arevalo",
+      "orcid": "https://orcid.org/0000-0002-5211-6051"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5070863677",
+      "display_name": "Beatriz Trénor",
+      "orcid": "https://orcid.org/0000-0001-9166-6112"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": null
+  },
+  {
+   "id": "https://openalex.org/W4407098122",
+   "doi": "https://doi.org/10.1038/s43588-025-00773-1",
+   "title": "Author Correction: Spatial modeling algorithms for reactions and transport in biological cells",
+   "publication_date": "2025-02-03",
+   "type": "erratum",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1038/s43588-025-00773-1",
+    "source": {
+     "display_name": "Nature Computational Science"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5013471227",
+      "display_name": "Emmet A. Francis",
+      "orcid": "https://orcid.org/0000-0001-6070-805X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5080784469",
+      "display_name": "Justin G. Laughlin",
+      "orcid": "https://orcid.org/0000-0001-8229-9760"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5035678454",
+      "display_name": "Jørgen S. Dokken",
+      "orcid": "https://orcid.org/0000-0001-6489-8858"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5085406263",
+      "display_name": "Christopher T. Lee",
+      "orcid": "https://orcid.org/0000-0002-0670-2308"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5050052245",
+      "display_name": "Marie Elisabeth Rognes",
+      "orcid": "https://orcid.org/0000-0002-6872-3710"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5044701434",
+      "display_name": "Padmini Rangamani",
+      "orcid": "https://orcid.org/0000-0001-5953-4347"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": {
+    "Correction": [
+     0
+    ],
+    "to:": [
+     1
+    ],
+    "Nature": [
+     2
+    ],
+    "Computational": [
+     3
+    ],
+    "Science": [
+     4
+    ],
+    "https://doi.org/10.1038/s43588-024-00745-x": [
+     5
+    ],
+    ",": [
+     6
+    ],
+    "published": [
+     7
+    ],
+    "online": [
+     8
+    ],
+    "19": [
+     9
+    ],
+    "December": [
+     10
+    ],
+    "2024.": [
+     11
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W4401809773",
+   "doi": "https://doi.org/10.1088/2057-1976/ad7268/v2/response1",
+   "title": "Author response for \"Automatic motion estimation with applications to hiPSC-CMs\"",
+   "publication_date": "2024-07-30",
+   "type": "peer-review",
+   "primary_location": {
+    "landing_page_url": "http://dx.doi.org/10.1088/2057-1976/ad7268/v2/response1",
+    "source": {
+     "display_name": "Publons reviews and discussion"
+    }
+   },
+   "best_oa_location": null,
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5060660907",
+      "display_name": "Verena Charwat",
+      "orcid": "https://orcid.org/0000-0002-2222-3702"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073133450",
+      "display_name": "Kevin E. Healy",
+      "orcid": "https://orcid.org/0000-0002-8524-3671"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": null
+  },
+  {
+   "id": "https://openalex.org/W2975864892",
+   "doi": "https://doi.org/10.21105/joss.01539",
+   "title": "pulse: A python package based on FEniCS for solving problems in cardiac mechanics",
+   "publication_date": "2019-09-24",
+   "type": "software-paper",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.21105/joss.01539",
+    "source": {
+     "display_name": "The Journal of Open Source Software"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": "https://joss.theoj.org/papers/10.21105/joss.01539.pdf"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    }
+   ],
+   "cited_by_count": 17,
+   "abstract_inverted_index": {
+    "pulse": [
+     0
+    ],
+    "is": [
+     1,
+     22,
+     33
+    ],
+    "a": [
+     2,
+     34
+    ],
+    "software": [
+     3
+    ],
+    "package": [
+     4
+    ],
+    "based": [
+     5
+    ],
+    "on": [
+     6
+    ],
+    "FEniCS": [
+     7
+    ],
+    "(Logg,": [
+     8
+    ],
+    "Mardal,": [
+     9
+    ],
+    "&": [
+     10
+    ],
+    "Wells,": [
+     11
+    ],
+    "2012)": [
+     12
+    ],
+    "that": [
+     13
+    ],
+    "aims": [
+     14
+    ],
+    "to": [
+     15,
+     25
+    ],
+    "solve": [
+     16,
+     26
+    ],
+    "problems": [
+     17,
+     29
+    ],
+    "in": [
+     18,
+     30
+    ],
+    "cardiac": [
+     19
+    ],
+    "mechanics": [
+     20
+    ],
+    "(but": [
+     21
+    ],
+    "easily": [
+     23
+    ],
+    "extended": [
+     24
+    ],
+    "more": [
+     27
+    ],
+    "general": [
+     28
+    ],
+    "continuum": [
+     31
+    ],
+    "mechanics).pulse": [
+     32
+    ],
+    "result": [
+     35
+    ],
+    "of": [
+     36,
+     46
+    ],
+    "the": [
+     37,
+     47,
+     51
+    ],
+    "author's": [
+     38
+    ],
+    "PhD": [
+     39
+    ],
+    "thesis": [
+     40
+    ],
+    "(H.N.": [
+     41
+    ],
+    "Finsberg,": [
+     42
+    ],
+    "2017),": [
+     43
+    ],
+    "where": [
+     44
+    ],
+    "most": [
+     45
+    ],
+    "relevant": [
+     48
+    ],
+    "background": [
+     49
+    ],
+    "for": [
+     50
+    ],
+    "code": [
+     52
+    ],
+    "can": [
+     53
+    ],
+    "be": [
+     54
+    ],
+    "found.": [
+     55
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2890146331",
+   "doi": "https://doi.org/10.5281/zenodo.19976284",
+   "title": "Patient-Specific Computational Modeling of Cardiac Mechanics",
+   "publication_date": "2018-01-01",
+   "type": "dissertation",
+   "primary_location": {
+    "landing_page_url": "https://nva.sikt.no/registration/0198cc61e6d1-8d27175a-9d38-4323-9c6e-32c0abccfae9",
+    "source": {
+     "display_name": "NVA (Nasjonalt vitenarkiv)"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": null
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    }
+   ],
+   "cited_by_count": 4,
+   "abstract_inverted_index": {
+    "Full": [
+     0
+    ],
+    "PhD": [
+     1
+    ],
+    "thesis,": [
+     2
+    ],
+    "see": [
+     3
+    ],
+    "https://nva.sikt.no/registration/0198cc61e6d1-8d27175a-9d38-4323-9c6e-32c0abccfae9": [
+     4
+    ],
+    "for": [
+     5
+    ],
+    "more": [
+     6
+    ],
+    "info": [
+     7
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2563731817",
+   "doi": "https://doi.org/10.1002/cnm.2863",
+   "title": "High‐resolution data assimilation of cardiac mechanics applied to a dyssynchronous ventricle",
+   "publication_date": "2017-04-02",
+   "type": "article",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1002/cnm.2863",
+    "source": {
+     "display_name": "International Journal for Numerical Methods in Biomedical Engineering"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/cnm.2863"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5048362259",
+      "display_name": "Gabriel Balaban",
+      "orcid": "https://orcid.org/0000-0002-6794-9611"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5020000711",
+      "display_name": "Hans Henrik Odland",
+      "orcid": "https://orcid.org/0000-0002-0868-4457"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5050052245",
+      "display_name": "Marie Elisabeth Rognes",
+      "orcid": "https://orcid.org/0000-0002-6872-3710"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5031228439",
+      "display_name": "Stian Ross",
+      "orcid": "https://orcid.org/0000-0002-2264-2288"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5037755067",
+      "display_name": "Joakim Sundnes",
+      "orcid": "https://orcid.org/0000-0002-1890-7722"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    }
+   ],
+   "cited_by_count": 26,
+   "abstract_inverted_index": {
+    "Computational": [
+     0
+    ],
+    "models": [
+     1,
+     22,
+     168
+    ],
+    "of": [
+     2,
+     54,
+     87
+    ],
+    "cardiac": [
+     3,
+     66
+    ],
+    "mechanics,": [
+     4
+    ],
+    "personalized": [
+     5,
+     89,
+     167
+    ],
+    "to": [
+     6,
+     11,
+     26,
+     57,
+     73,
+     91,
+     169
+    ],
+    "a": [
+     7,
+     88,
+     100,
+     131,
+     137,
+     141,
+     157
+    ],
+    "patient,": [
+     8
+    ],
+    "offer": [
+     9
+    ],
+    "access": [
+     10
+    ],
+    "mechanical": [
+     12
+    ],
+    "information": [
+     13
+    ],
+    "above": [
+     14
+    ],
+    "and": [
+     15,
+     28,
+     35,
+     83,
+     135,
+     161,
+     172
+    ],
+    "beyond": [
+     16
+    ],
+    "direct": [
+     17
+    ],
+    "medical": [
+     18
+    ],
+    "imaging.": [
+     19
+    ],
+    "Additionally,": [
+     20
+    ],
+    "such": [
+     21
+    ],
+    "can": [
+     23,
+     121
+    ],
+    "be": [
+     24
+    ],
+    "used": [
+     25
+    ],
+    "optimize": [
+     27
+    ],
+    "plan": [
+     29
+    ],
+    "therapies": [
+     30
+    ],
+    "in-silico,": [
+     31
+    ],
+    "thereby": [
+     32,
+     84
+    ],
+    "reducing": [
+     33
+    ],
+    "risks": [
+     34
+    ],
+    "improving": [
+     36
+    ],
+    "patient": [
+     37,
+     59
+    ],
+    "outcome.": [
+     38
+    ],
+    "Model": [
+     39
+    ],
+    "personalization": [
+     40
+    ],
+    "has": [
+     41
+    ],
+    "traditionally": [
+     42
+    ],
+    "been": [
+     43
+    ],
+    "achieved": [
+     44
+    ],
+    "by": [
+     45,
+     112
+    ],
+    "data": [
+     46,
+     62,
+     117,
+     133
+    ],
+    "assimilation,": [
+     47
+    ],
+    "which": [
+     48
+    ],
+    "is": [
+     49
+    ],
+    "the": [
+     50,
+     85,
+     153
+    ],
+    "tuning": [
+     51
+    ],
+    "or": [
+     52,
+     102
+    ],
+    "optimization": [
+     53,
+     159
+    ],
+    "model": [
+     55,
+     90
+    ],
+    "parameters": [
+     56
+    ],
+    "match": [
+     58
+    ],
+    "observations.": [
+     60
+    ],
+    "Current": [
+     61
+    ],
+    "assimilation": [
+     63,
+     118
+    ],
+    "procedures": [
+     64
+    ],
+    "for": [
+     65,
+     93,
+     166
+    ],
+    "mechanics": [
+     67
+    ],
+    "are": [
+     68,
+     96
+    ],
+    "limited": [
+     69
+    ],
+    "in": [
+     70,
+     99
+    ],
+    "their": [
+     71
+    ],
+    "ability": [
+     72,
+     86
+    ],
+    "efficiently": [
+     74,
+     122,
+     155
+    ],
+    "handle": [
+     75,
+     123
+    ],
+    "high-dimensional": [
+     76,
+     124,
+     158
+    ],
+    "parameters.": [
+     77,
+     125
+    ],
+    "This": [
+     78
+    ],
+    "restricts": [
+     79
+    ],
+    "parameter": [
+     80,
+     160
+    ],
+    "spatial": [
+     81
+    ],
+    "resolution,": [
+     82
+    ],
+    "account": [
+     92
+    ],
+    "heterogeneities": [
+     94
+    ],
+    "that": [
+     95,
+     120,
+     152
+    ],
+    "often": [
+     97
+    ],
+    "present": [
+     98
+    ],
+    "diseased": [
+     101
+    ],
+    "injured": [
+     103
+    ],
+    "heart.": [
+     104
+    ],
+    "In": [
+     105
+    ],
+    "this": [
+     106,
+     110,
+     128
+    ],
+    "paper,": [
+     107
+    ],
+    "we": [
+     108
+    ],
+    "address": [
+     109
+    ],
+    "limitation": [
+     111
+    ],
+    "proposing": [
+     113
+    ],
+    "an": [
+     114,
+     163
+    ],
+    "adjoint": [
+     115
+    ],
+    "gradient-based": [
+     116
+    ],
+    "method": [
+     119,
+     154
+    ],
+    "We": [
+     126
+    ],
+    "test": [
+     127
+    ],
+    "procedure": [
+     129
+    ],
+    "on": [
+     130
+    ],
+    "synthetic": [
+     132,
+     171
+    ],
+    "set": [
+     134
+    ],
+    "provide": [
+     136
+    ],
+    "clinical": [
+     138,
+     173
+    ],
+    "example": [
+     139
+    ],
+    "with": [
+     140,
+     145
+    ],
+    "dyssynchronous": [
+     142
+    ],
+    "left": [
+     143
+    ],
+    "ventricle": [
+     144
+    ],
+    "highly": [
+     146
+    ],
+    "irregular": [
+     147
+    ],
+    "motion.": [
+     148
+    ],
+    "Our": [
+     149
+    ],
+    "results": [
+     150
+    ],
+    "show": [
+     151
+    ],
+    "handles": [
+     156
+    ],
+    "produces": [
+     162
+    ],
+    "excellent": [
+     164
+    ],
+    "agreement": [
+     165
+    ],
+    "both": [
+     170
+    ],
+    "data.": [
+     174
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/W2588635211",
+   "doi": null,
+   "title": "Patientspecic modeling of Cardiac Mechanics using the Active Strain formulation",
+   "publication_date": "2014-01-01",
+   "type": "article",
+   "primary_location": {
+    "landing_page_url": "https://www.sintef.no/contentassets/ec0e7d544b83407f93a1f3e6bdb7de96/finsberg_poster.pdf",
+    "source": null
+   },
+   "best_oa_location": {
+    "pdf_url": "https://www.sintef.no/contentassets/ec0e7d544b83407f93a1f3e6bdb7de96/finsberg_poster.pdf"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5048362259",
+      "display_name": "Gabriel Balaban",
+      "orcid": "https://orcid.org/0000-0002-6794-9611"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5037755067",
+      "display_name": "Joakim Sundnes",
+      "orcid": "https://orcid.org/0000-0002-1890-7722"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5050052245",
+      "display_name": "Marie Elisabeth Rognes",
+      "orcid": "https://orcid.org/0000-0002-6872-3710"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5031228439",
+      "display_name": "Stian Ross",
+      "orcid": "https://orcid.org/0000-0002-2264-2288"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5020000711",
+      "display_name": "Hans Henrik Odland",
+      "orcid": "https://orcid.org/0000-0002-0868-4457"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    }
+   ],
+   "cited_by_count": 0,
+   "abstract_inverted_index": {
+    "Important": [
+     0
+    ],
+    "features": [
+     1
+    ],
+    "in": [
+     2,
+     10,
+     25
+    ],
+    "cardiac": [
+     3,
+     55
+    ],
+    "mechanics": [
+     4,
+     52
+    ],
+    "that": [
+     5,
+     20
+    ],
+    "cannot": [
+     6
+    ],
+    "easily": [
+     7
+    ],
+    "be": [
+     8,
+     14
+    ],
+    "measured": [
+     9,
+     76
+    ],
+    "the": [
+     11,
+     26,
+     51,
+     68,
+     72,
+     75,
+     127
+    ],
+    "clinic,": [
+     12
+    ],
+    "can": [
+     13
+    ],
+    "computed": [
+     15
+    ],
+    "using": [
+     16,
+     97
+    ],
+    "a": [
+     17,
+     30,
+     36,
+     54,
+     63,
+     87,
+     98,
+     122
+    ],
+    "computational": [
+     18,
+     56
+    ],
+    "model": [
+     19
+    ],
+    "is": [
+     21,
+     60,
+     94,
+     118
+    ],
+    "calibrated": [
+     22
+    ],
+    "to": [
+     23,
+     49,
+     120
+    ],
+    "behave": [
+     24
+    ],
+    "same": [
+     27
+    ],
+    "way": [
+     28
+    ],
+    "as": [
+     29,
+     41,
+     62
+    ],
+    "patient’s": [
+     31
+    ],
+    "heart.": [
+     32
+    ],
+    "To": [
+     33
+    ],
+    "construct": [
+     34
+    ],
+    "such": [
+     35,
+     40
+    ],
+    "model,": [
+     37
+    ],
+    "clinical": [
+     38
+    ],
+    "measurements": [
+     39
+    ],
+    "strain,": [
+     42
+    ],
+    "volume": [
+     43
+    ],
+    "and": [
+     44,
+     77,
+     86,
+     103,
+     117
+    ],
+    "cavity": [
+     45
+    ],
+    "pressure": [
+     46
+    ],
+    "are": [
+     47,
+     83
+    ],
+    "used": [
+     48
+    ],
+    "personalize": [
+     50
+    ],
+    "of": [
+     53
+    ],
+    "model.": [
+     57
+    ],
+    "The": [
+     58,
+     80,
+     92,
+     109
+    ],
+    "problem": [
+     59,
+     66
+    ],
+    "formulated": [
+     61
+    ],
+    "PDE-constrained": [
+     64
+    ],
+    "optimization": [
+     65,
+     101
+    ],
+    "where": [
+     67
+    ],
+    "minimization": [
+     69,
+     93
+    ],
+    "functional": [
+     70
+    ],
+    "represents": [
+     71
+    ],
+    "misfit": [
+     73
+    ],
+    "between": [
+     74
+    ],
+    "simulated": [
+     78
+    ],
+    "data.": [
+     79
+    ],
+    "target": [
+     81
+    ],
+    "parameters": [
+     82,
+     85
+    ],
+    "material": [
+     84
+    ],
+    "spatially": [
+     88
+    ],
+    "varying": [
+     89
+    ],
+    "contraction": [
+     90,
+     124
+    ],
+    "parameter.": [
+     91
+    ],
+    "carried": [
+     95
+    ],
+    "out": [
+     96
+    ],
+    "gradient": [
+     99
+    ],
+    "based": [
+     100
+    ],
+    "algorithm": [
+     102
+    ],
+    "an": [
+     104
+    ],
+    "automatically": [
+     105
+    ],
+    "derived": [
+     106
+    ],
+    "adjoint": [
+     107
+    ],
+    "equation.": [
+     108
+    ],
+    "method": [
+     110
+    ],
+    "has": [
+     111
+    ],
+    "been": [
+     112
+    ],
+    "tested": [
+     113
+    ],
+    "on": [
+     114,
+     126
+    ],
+    "synthetic": [
+     115
+    ],
+    "data,": [
+     116
+    ],
+    "able": [
+     119
+    ],
+    "reproduce": [
+     121
+    ],
+    "prescribed": [
+     123
+    ],
+    "pattern": [
+     125
+    ],
+    "left": [
+     128
+    ],
+    "ventricle.": [
+     129
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/WSYNTH1",
+   "doi": "https://doi.org/10.1101/2025.01.01.000001",
+   "title": "Mechanical load inhibits cancer growth in mouse and human hearts.",
+   "publication_date": "2025-01-01",
+   "type": "preprint",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1101/2025.01.01.000001",
+    "source": {
+     "display_name": "bioRxiv (Cold Spring Harbor Laboratory)"
+    }
+   },
+   "best_oa_location": null,
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5007988989",
+      "display_name": "Giulio Ciucci",
+      "orcid": "https://orcid.org/0009-0000-0344-2718"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5001260256",
+      "display_name": "Daniela Lorizio",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5134402311",
+      "display_name": "Nicoletta Bartoloni",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5047084538",
+      "display_name": "Mauricio Budini",
+      "orcid": "https://orcid.org/0000-0003-1821-291X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5043540285",
+      "display_name": "Andrea Colliva",
+      "orcid": "https://orcid.org/0009-0001-4378-6248"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5046467955",
+      "display_name": "Simone Vodret",
+      "orcid": "https://orcid.org/0000-0003-1627-4404"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5065907403",
+      "display_name": "Anh-Vu Nguyen",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5124327559",
+      "display_name": "Lorenzo Ciacci",
+      "orcid": "https://orcid.org/0009-0008-4975-167X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089907028",
+      "display_name": "Bernhard Texler",
+      "orcid": "https://orcid.org/0000-0001-5563-5618"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5046933414",
+      "display_name": "Benno Cardini",
+      "orcid": "https://orcid.org/0000-0003-0103-1717"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5003601808",
+      "display_name": "Rupert Oberhuber",
+      "orcid": "https://orcid.org/0000-0003-2752-2557"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5134421349",
+      "display_name": "Sofia Bindelli",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5134378424",
+      "display_name": "Ilaria Luciana Carlotta Del Giudice",
+      "orcid": "https://orcid.org/0009-0001-5612-5625"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5030764152",
+      "display_name": "Roman Vuerich",
+      "orcid": "https://orcid.org/0000-0002-5519-248X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5081674317",
+      "display_name": "Francesco Riccitelli",
+      "orcid": "https://orcid.org/0009-0008-8141-4681"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5042500997",
+      "display_name": "Elena Zago",
+      "orcid": "https://orcid.org/0009-0002-7831-9903"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5064628212",
+      "display_name": "Mattia Chiesa",
+      "orcid": "https://orcid.org/0000-0001-7427-9954"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5079534687",
+      "display_name": "Gianluca Lorenzo Perrucci",
+      "orcid": "https://orcid.org/0000-0002-4758-6040"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5044812537",
+      "display_name": "Rossana Bussani",
+      "orcid": "https://orcid.org/0000-0001-8241-9726"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5103982654",
+      "display_name": "Furio Silvestri",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5047678864",
+      "display_name": "Manuel Maglione",
+      "orcid": "https://orcid.org/0000-0003-1479-6129"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5064805458",
+      "display_name": "Gaetano Ivan Dellino",
+      "orcid": "https://orcid.org/0000-0002-8673-4560"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5024753725",
+      "display_name": "Gianfranco Sinagra",
+      "orcid": "https://orcid.org/0000-0003-2700-8478"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5038230299",
+      "display_name": "Mauro Giacca",
+      "orcid": "https://orcid.org/0000-0003-2927-7225"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5011450375",
+      "display_name": "Thomas Eschenhagen",
+      "orcid": "https://orcid.org/0000-0003-1750-1170"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5034394063",
+      "display_name": "Paolo Golino",
+      "orcid": "https://orcid.org/0000-0002-3590-6983"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5061735743",
+      "display_name": "Giulio Pompilio",
+      "orcid": "https://orcid.org/0000-0003-2581-5735"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5057101865",
+      "display_name": "Pier Giuseppe Pelicci",
+      "orcid": "https://orcid.org/0000-0002-5076-2316"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5087771861",
+      "display_name": "Laura Andolfi",
+      "orcid": "https://orcid.org/0000-0001-6380-6747"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5008667766",
+      "display_name": "Maurizio Pinamonti",
+      "orcid": "https://orcid.org/0000-0002-9277-9378"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5061578736",
+      "display_name": "Matteo Dal Ferro",
+      "orcid": "https://orcid.org/0000-0002-2310-0448"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5090070475",
+      "display_name": "Francesco S. Loffredo",
+      "orcid": "https://orcid.org/0000-0001-5911-780X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5022450686",
+      "display_name": "Serena Zacchigna",
+      "orcid": "https://orcid.org/0000-0001-6705-3076"
+     }
+    }
+   ],
+   "cited_by_count": 27,
+   "abstract_inverted_index": {
+    "The": [
+     0
+    ],
+    "heart": [
+     1,
+     52,
+     102
+    ],
+    "rarely": [
+     2
+    ],
+    "develops": [
+     3
+    ],
+    "cancer,": [
+     4
+    ],
+    "and,": [
+     5
+    ],
+    "at": [
+     6,
+     84
+    ],
+    "the": [
+     7,
+     37,
+     64,
+     101
+    ],
+    "same": [
+     8
+    ],
+    "time,": [
+     9
+    ],
+    "it": [
+     10
+    ],
+    "lacks": [
+     11
+    ],
+    "regenerative": [
+     12
+    ],
+    "capacity,": [
+     13
+    ],
+    "as": [
+     14,
+     90
+    ],
+    "cardiomyocytes": [
+     15
+    ],
+    "stop": [
+     16
+    ],
+    "proliferating": [
+     17
+    ],
+    "after": [
+     18
+    ],
+    "birth.": [
+     19
+    ],
+    "This": [
+     20
+    ],
+    "suggests": [
+     21
+    ],
+    "that": [
+     22,
+     56
+    ],
+    "mechanisms": [
+     23
+    ],
+    "limiting": [
+     24
+    ],
+    "cardiac": [
+     25,
+     70
+    ],
+    "regeneration": [
+     26
+    ],
+    "may": [
+     27
+    ],
+    "also": [
+     28
+    ],
+    "protect": [
+     29,
+     100
+    ],
+    "against": [
+     30
+    ],
+    "cancer.": [
+     31
+    ],
+    "In": [
+     32
+    ],
+    "this": [
+     33
+    ],
+    "work,": [
+     34
+    ],
+    "we": [
+     35
+    ],
+    "investigated": [
+     36
+    ],
+    "role": [
+     38
+    ],
+    "of": [
+     39,
+     68
+    ],
+    "mechanical": [
+     40,
+     57,
+     98,
+     114
+    ],
+    "load": [
+     41,
+     58
+    ],
+    "and": [
+     42,
+     48,
+     76,
+     105
+    ],
+    "used": [
+     43
+    ],
+    "in": [
+     44,
+     63
+    ],
+    "vivo": [
+     45,
+     50
+    ],
+    "cancer": [
+     46,
+     60,
+     104,
+     110
+    ],
+    "models": [
+     47
+    ],
+    "ex": [
+     49
+    ],
+    "engineered": [
+     51
+    ],
+    "tissues": [
+     53
+    ],
+    "to": [
+     54
+    ],
+    "show": [
+     55
+    ],
+    "reduces": [
+     59
+    ],
+    "cell": [
+     61
+    ],
+    "proliferation": [
+     62
+    ],
+    "myocardium.": [
+     65
+    ],
+    "Spatial": [
+     66
+    ],
+    "transcriptomics": [
+     67
+    ],
+    "human": [
+     69
+    ],
+    "metastases": [
+     71
+    ],
+    "revealed": [
+     72
+    ],
+    "decreased": [
+     73
+    ],
+    "histone": [
+     74
+    ],
+    "methylation": [
+     75
+    ],
+    "chromatin": [
+     77,
+     82
+    ],
+    "compaction.": [
+     78
+    ],
+    "These": [
+     79
+    ],
+    "changes": [
+     80
+    ],
+    "affect": [
+     81
+    ],
+    "accessibility": [
+     83
+    ],
+    "proliferation-related": [
+     85
+    ],
+    "loci,": [
+     86
+    ],
+    "with": [
+     87
+    ],
+    "Nesprin-2": [
+     88
+    ],
+    "identified": [
+     89
+    ],
+    "a": [
+     91
+    ],
+    "key": [
+     92
+    ],
+    "mechanosensor.": [
+     93
+    ],
+    "Our": [
+     94
+    ],
+    "results": [
+     95
+    ],
+    "uncover": [
+     96
+    ],
+    "how": [
+     97
+    ],
+    "forces": [
+     99
+    ],
+    "from": [
+     103
+    ],
+    "suggest": [
+     106
+    ],
+    "potential": [
+     107
+    ],
+    "strategies": [
+     108
+    ],
+    "for": [
+     109
+    ],
+    "therapy": [
+     111
+    ],
+    "based": [
+     112
+    ],
+    "on": [
+     113
+    ],
+    "stimulation.": [
+     115
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/WSYNTH2",
+   "doi": "https://doi.org/10.1007/s10237-018-1028-5",
+   "title": "<i>In vivo</i> estimation of elastic heterogeneity in an infarcted human heart",
+   "publication_date": "2018-05-17",
+   "type": "article",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.1007/s10237-018-1028-5",
+    "source": {
+     "display_name": "Biomechanics and Modeling in Mechanobiology"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": "https://link.springer.com/content/pdf/10.1007/s10237-018-1028-5.pdf"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5048362259",
+      "display_name": "Gabriel Balaban",
+      "orcid": "https://orcid.org/0000-0002-6794-9611"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5089294420",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5013806448",
+      "display_name": "Simon W. Funke",
+      "orcid": "https://orcid.org/0000-0003-4709-8415"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5108619539",
+      "display_name": "Trine Fink Haland",
+      "orcid": null
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5044479141",
+      "display_name": "Einar Hopp",
+      "orcid": "https://orcid.org/0000-0003-3905-2986"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5037755067",
+      "display_name": "Joakim Sundnes",
+      "orcid": "https://orcid.org/0000-0002-1890-7722"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5050052245",
+      "display_name": "Marie Elisabeth Rognes",
+      "orcid": "https://orcid.org/0000-0002-6872-3710"
+     }
+    }
+   ],
+   "cited_by_count": 31,
+   "abstract_inverted_index": {
+    "In": [
+     0,
+     65
+    ],
+    "myocardial": [
+     1,
+     117
+    ],
+    "infarction,": [
+     2
+    ],
+    "muscle": [
+     3
+    ],
+    "tissue": [
+     4,
+     58
+    ],
+    "of": [
+     5,
+     13,
+     25,
+     59,
+     86,
+     100,
+     148,
+     159,
+     164,
+     180
+    ],
+    "the": [
+     6,
+     57,
+     157,
+     169,
+     177
+    ],
+    "heart": [
+     7,
+     31,
+     61
+    ],
+    "is": [
+     8,
+     93,
+     168
+    ],
+    "damaged": [
+     9
+    ],
+    "as": [
+     10
+    ],
+    "a": [
+     11,
+     60,
+     70,
+     83,
+     96,
+     113,
+     116,
+     145
+    ],
+    "result": [
+     12
+    ],
+    "ceased": [
+     14
+    ],
+    "or": [
+     15
+    ],
+    "severely": [
+     16
+    ],
+    "impaired": [
+     17
+    ],
+    "blood": [
+     18
+    ],
+    "flow.": [
+     19
+    ],
+    "Survivors": [
+     20
+    ],
+    "have": [
+     21
+    ],
+    "an": [
+     22,
+     36,
+     63
+    ],
+    "increased": [
+     23
+    ],
+    "risk": [
+     24
+    ],
+    "further": [
+     26
+    ],
+    "complications,": [
+     27
+    ],
+    "possibly": [
+     28
+    ],
+    "leading": [
+     29
+    ],
+    "to": [
+     30,
+     44,
+     54,
+     121,
+     133,
+     161,
+     171,
+     176
+    ],
+    "failure.": [
+     32
+    ],
+    "Material": [
+     33
+    ],
+    "properties": [
+     34,
+     50,
+     81
+    ],
+    "play": [
+     35
+    ],
+    "important": [
+     37,
+     178
+    ],
+    "role": [
+     38
+    ],
+    "in": [
+     39,
+     47,
+     82,
+     106,
+     137,
+     156,
+     185
+    ],
+    "determining": [
+     40
+    ],
+    "post-infarction": [
+     41
+    ],
+    "outcome.": [
+     42
+    ],
+    "Due": [
+     43
+    ],
+    "spatial": [
+     45
+    ],
+    "variation": [
+     46
+    ],
+    "scarring,": [
+     48
+    ],
+    "material": [
+     49,
+     80,
+     153
+    ],
+    "can": [
+     51,
+     75
+    ],
+    "be": [
+     52
+    ],
+    "expected": [
+     53
+    ],
+    "vary": [
+     55
+    ],
+    "throughout": [
+     56
+    ],
+    "after": [
+     62
+    ],
+    "infarction.": [
+     64,
+     118
+    ],
+    "this": [
+     66
+    ],
+    "study": [
+     67,
+     167
+    ],
+    "we": [
+     68
+    ],
+    "propose": [
+     69
+    ],
+    "data": [
+     71,
+     91,
+     142,
+     174
+    ],
+    "assimilation": [
+     72,
+     92,
+     175
+    ],
+    "technique": [
+     73
+    ],
+    "that": [
+     74
+    ],
+    "efficiently": [
+     76
+    ],
+    "estimate": [
+     77
+    ],
+    "heterogeneous": [
+     78
+    ],
+    "elastic": [
+     79,
+     183
+    ],
+    "personalized": [
+     84
+    ],
+    "model": [
+     85
+    ],
+    "cardiac": [
+     87,
+     182
+    ],
+    "mechanics.": [
+     88
+    ],
+    "The": [
+     89
+    ],
+    "proposed": [
+     90
+    ],
+    "tested": [
+     94
+    ],
+    "on": [
+     95
+    ],
+    "clinical": [
+     97
+    ],
+    "dataset": [
+     98
+    ],
+    "consisting": [
+     99
+    ],
+    "regional": [
+     101,
+     122,
+     135
+    ],
+    "left": [
+     102
+    ],
+    "ventricular": [
+     103
+    ],
+    "strains": [
+     104,
+     123
+    ],
+    "and": [
+     105,
+     126
+    ],
+    "vivo": [
+     107
+    ],
+    "pressures": [
+     108
+    ],
+    "during": [
+     109
+    ],
+    "atrial": [
+     110
+    ],
+    "systole": [
+     111
+    ],
+    "from": [
+     112,
+     187
+    ],
+    "human": [
+     114
+    ],
+    "with": [
+     115
+    ],
+    "Good": [
+     119
+    ],
+    "matches": [
+     120
+    ],
+    "are": [
+     124,
+     130
+    ],
+    "obtained,": [
+     125
+    ],
+    "simulated": [
+     127
+    ],
+    "equi-biaxial": [
+     128
+    ],
+    "tests": [
+     129
+    ],
+    "carried": [
+     131
+    ],
+    "out": [
+     132
+    ],
+    "demonstrate": [
+     134
+    ],
+    "heterogeneities": [
+     136,
+     184
+    ],
+    "stress-strain": [
+     138
+    ],
+    "relationships.": [
+     139
+    ],
+    "A": [
+     140
+    ],
+    "synthetic": [
+     141
+    ],
+    "test": [
+     143
+    ],
+    "shows": [
+     144
+    ],
+    "good": [
+     146
+    ],
+    "match": [
+     147
+    ],
+    "estimated": [
+     149
+    ],
+    "versus": [
+     150
+    ],
+    "ground": [
+     151
+    ],
+    "truth": [
+     152
+    ],
+    "parameter": [
+     154
+    ],
+    "fields": [
+     155
+    ],
+    "presence": [
+     158
+    ],
+    "no": [
+     160
+    ],
+    "low": [
+     162
+    ],
+    "levels": [
+     163
+    ],
+    "noise.": [
+     165
+    ],
+    "This": [
+     166
+    ],
+    "first": [
+     170
+    ],
+    "apply": [
+     172
+    ],
+    "adjoint-based": [
+     173
+    ],
+    "problem": [
+     179
+    ],
+    "estimating": [
+     181
+    ],
+    "3-D": [
+     186
+    ],
+    "medical": [
+     188
+    ],
+    "images.": [
+     189
+    ]
+   }
+  },
+  {
+   "id": "https://openalex.org/WSYNTH3",
+   "doi": "https://doi.org/10.3389/fphar.2019.01648",
+   "title": "Improved Computational Identification of Drug Response Using Optical Measurements of Human Stem Cell Derived Cardiomyocytes in Microphysiological Systems",
+   "publication_date": "2020-02-12",
+   "type": "article",
+   "primary_location": {
+    "landing_page_url": "https://doi.org/10.3389/fphar.2019.01648",
+    "source": {
+     "display_name": "Frontiers in Pharmacology"
+    }
+   },
+   "best_oa_location": {
+    "pdf_url": "https://www.frontiersin.org/articles/10.3389/fphar.2019.01648/pdf"
+   },
+   "authorships": [
+    {
+     "author": {
+      "id": "https://openalex.org/A5040424903",
+      "display_name": "Karoline Horgmo Jæger",
+      "orcid": "https://orcid.org/0000-0003-4234-9094"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5060660907",
+      "display_name": "Verena Charwat",
+      "orcid": "https://orcid.org/0000-0002-2222-3702"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5012184061",
+      "display_name": "Bérénice Charrez",
+      "orcid": "https://orcid.org/0000-0002-8995-8973"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A999",
+      "display_name": "Henrik Nicolay Topnes Finsberg",
+      "orcid": "https://orcid.org/0000-0003-3766-2393"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5035987989",
+      "display_name": "Mary M. Maleckar",
+      "orcid": "https://orcid.org/0000-0002-7012-3853"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073185963",
+      "display_name": "Samuel Wall",
+      "orcid": "https://orcid.org/0000-0002-2487-703X"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5073133450",
+      "display_name": "Kevin E. Healy",
+      "orcid": "https://orcid.org/0000-0002-8524-3671"
+     }
+    },
+    {
+     "author": {
+      "id": "https://openalex.org/A5016700859",
+      "display_name": "Aslak Tveito",
+      "orcid": "https://orcid.org/0000-0003-2362-146X"
+     }
+    }
+   ],
+   "cited_by_count": 56,
+   "abstract_inverted_index": {
+    "Cardiomyocytes": [
+     0
+    ],
+    "derived": [
+     1,
+     82
+    ],
+    "from": [
+     2
+    ],
+    "human": [
+     3,
+     38
+    ],
+    "induced": [
+     4,
+     169
+    ],
+    "pluripotent": [
+     5
+    ],
+    "stem": [
+     6,
+     80,
+     207
+    ],
+    "cells": [
+     7,
+     65
+    ],
+    "(hiPSC-CMs)": [
+     8
+    ],
+    "hold": [
+     9
+    ],
+    "great": [
+     10
+    ],
+    "potential": [
+     11,
+     128
+    ],
+    "for": [
+     12,
+     63,
+     151,
+     203
+    ],
+    "drug": [
+     13,
+     61,
+     143,
+     168,
+     198
+    ],
+    "screening": [
+     14
+    ],
+    "applications.": [
+     15
+    ],
+    "However,": [
+     16
+    ],
+    "their": [
+     17
+    ],
+    "usefulness": [
+     18
+    ],
+    "is": [
+     19,
+     189
+    ],
+    "limited": [
+     20
+    ],
+    "by": [
+     21
+    ],
+    "the": [
+     22,
+     26,
+     36,
+     92,
+     109,
+     186
+    ],
+    "relative": [
+     23
+    ],
+    "immaturity": [
+     24
+    ],
+    "of": [
+     25,
+     72,
+     94,
+     111,
+     114,
+     141,
+     153
+    ],
+    "cells'": [
+     27
+    ],
+    "electrophysiological": [
+     28
+    ],
+    "properties": [
+     29
+    ],
+    "as": [
+     30,
+     178
+    ],
+    "compared": [
+     31
+    ],
+    "to": [
+     32,
+     49,
+     104,
+     130,
+     196
+    ],
+    "native": [
+     33
+    ],
+    "cardiomyocytes": [
+     34,
+     202
+    ],
+    "in": [
+     35,
+     69,
+     79,
+     180,
+     200
+    ],
+    "adult": [
+     37,
+     64,
+     106,
+     135,
+     201
+    ],
+    "heart.": [
+     39
+    ],
+    "In": [
+     40
+    ],
+    "this": [
+     41,
+     51,
+     102
+    ],
+    "work,": [
+     42
+    ],
+    "we": [
+     43,
+     123
+    ],
+    "extend": [
+     44
+    ],
+    "and": [
+     45,
+     75,
+     100,
+     117,
+     134,
+     145,
+     173
+    ],
+    "improve": [
+     46
+    ],
+    "on": [
+     47,
+     54,
+     67
+    ],
+    "methodology": [
+     48,
+     86,
+     165,
+     188
+    ],
+    "address": [
+     50
+    ],
+    "limitation,": [
+     52
+    ],
+    "building": [
+     53
+    ],
+    "previously": [
+     55
+    ],
+    "introduced": [
+     56
+    ],
+    "computational": [
+     57,
+     194
+    ],
+    "procedures": [
+     58,
+     195
+    ],
+    "which": [
+     59
+    ],
+    "predict": [
+     60
+    ],
+    "effects": [
+     62,
+     199
+    ],
+    "based": [
+     66
+    ],
+    "changes": [
+     68,
+     90,
+     170
+    ],
+    "optical": [
+     70
+    ],
+    "measurements": [
+     71,
+     156
+    ],
+    "action": [
+     73,
+     127
+    ],
+    "potentials": [
+     74
+    ],
+    "Ca2+": [
+     76
+    ],
+    "transients": [
+     77
+    ],
+    "made": [
+     78
+    ],
+    "cell": [
+     81
+    ],
+    "cardiac": [
+     83
+    ],
+    "microtissues.": [
+     84
+    ],
+    "This": [
+     85
+    ],
+    "quantifies": [
+     87
+    ],
+    "ion": [
+     88
+    ],
+    "channel": [
+     89
+    ],
+    "through": [
+     91,
+     108
+    ],
+    "inversion": [
+     93
+    ],
+    "data": [
+     95
+    ],
+    "into": [
+     96
+    ],
+    "a": [
+     97,
+     147,
+     190
+    ],
+    "mathematical": [
+     98
+    ],
+    "model,": [
+     99
+    ],
+    "maps": [
+     101
+    ],
+    "response": [
+     103
+    ],
+    "an": [
+     105,
+     125,
+     138
+    ],
+    "phenotype": [
+     107
+    ],
+    "assumption": [
+     110
+    ],
+    "functional": [
+     112
+    ],
+    "invariance": [
+     113
+    ],
+    "fundamental": [
+     115
+    ],
+    "intracellular": [
+     116
+    ],
+    "membrane": [
+     118
+    ],
+    "channels": [
+     119
+    ],
+    "during": [
+     120
+    ],
+    "maturation.": [
+     121
+    ],
+    "Here,": [
+     122
+    ],
+    "utilize": [
+     124
+    ],
+    "updated": [
+     126,
+     187
+    ],
+    "model": [
+     129,
+     140
+    ],
+    "represent": [
+     131
+    ],
+    "both": [
+     132
+    ],
+    "hiPSC-CMs": [
+     133
+    ],
+    "cardiomyocytes,": [
+     136
+    ],
+    "apply": [
+     137
+    ],
+    "IC50-based": [
+     139
+    ],
+    "dose-dependent": [
+     142
+    ],
+    "effects,": [
+     144
+    ],
+    "introduce": [
+     146
+    ],
+    "continuation-based": [
+     148
+    ],
+    "optimization": [
+     149
+    ],
+    "algorithm": [
+     150
+    ],
+    "analysis": [
+     152
+    ],
+    "dose": [
+     154
+    ],
+    "escalation": [
+     155
+    ],
+    "using": [
+     157,
+     206
+    ],
+    "five": [
+     158
+    ],
+    "drugs": [
+     159,
+     205
+    ],
+    "with": [
+     160,
+     182
+    ],
+    "known": [
+     161
+    ],
+    "effects.": [
+     162
+    ],
+    "The": [
+     163
+    ],
+    "improved": [
+     164
+    ],
+    "can": [
+     166
+    ],
+    "identify": [
+     167
+    ],
+    "more": [
+     171
+    ],
+    "efficiently,": [
+     172
+    ],
+    "quantitate": [
+     174
+    ],
+    "important": [
+     175
+    ],
+    "metrics": [
+     176
+    ],
+    "such": [
+     177
+    ],
+    "IC50": [
+     179
+    ],
+    "line": [
+     181
+    ],
+    "published": [
+     183
+    ],
+    "values.": [
+     184
+    ],
+    "Consequently,": [
+     185
+    ],
+    "step": [
+     191
+    ],
+    "towards": [
+     192
+    ],
+    "employing": [
+     193
+    ],
+    "elucidate": [
+     197
+    ],
+    "new": [
+     204
+    ],
+    "cell-derived": [
+     208
+    ],
+    "experimental": [
+     209
+    ],
+    "tissues.": [
+     210
+    ]
+   }
+  }
+ ]
+}

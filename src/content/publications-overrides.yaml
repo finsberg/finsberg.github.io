@@ -6,5 +6,24 @@
 #   pdf / code: URL       add a PDF or code button
 #   slug: my-slug         pin the URL /publication/<slug>
 # extra: papers OpenAlex does not know about (see README for the fields)
-overrides: {}
-extra: []
+overrides:
+  # keep the old URL of the hand-added gotranx paper below
+  manual-gotranx:
+    slug: "gotranx:-general-ode"
+extra:
+  # Not (yet) indexed by OpenAlex. Fields: id, title, date, kind (journal|preprint|book|conference|thesis),
+  # venue, authors (name, isMe), url, and optionally doi, pdf, abstract, code, featured, projects.
+  - id: manual-gotranx
+    title: "gotranx: General ODE translator"
+    date: "2024-10-17"
+    kind: journal
+    venue: Journal of Open Source Software
+    doi: 10.21105/joss.07063
+    url: https://doi.org/10.21105/joss.07063
+    authors:
+      - { name: Henrik Finsberg, isMe: true }
+      - { name: Johan Hake }
+    abstract: >-
+      We introduce gotranx, a General ODE Translator for automatic code generation of ordinary differential
+      equations (ODEs). The user writes the ODE in a markup language with the file extension .ode and the tool
+      generates code with numerical schemes for solving the ODE in different programming languages.
