@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { load as yamlLoad } from 'js-yaml';
 import { overridesFileSchema, type Overrides, PUB_KINDS } from '../content/schemas';
-import { withCache } from './cache';
+import { readCache, withCache } from './cache';
 
 export type PubKind = (typeof PUB_KINDS)[number];
 export type Publication = {
@@ -26,7 +26,7 @@ const KIND: Record<string, PubKind> = {
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 export function stripTags(s: string): string {
   return s
-    .replace(/<[^>]*>/g, '')
+    .replace(/<\/?[a-z][\w:.-]*(?:\s[^<>]*)?\/?>/gi, '') // only real tags: "< 2 mm … > 97%" must survive
     .replace(/&(#x?[0-9a-f]+|[a-z]+);/gi, (m, e: string) => {
       if (e[0] === '#') return String.fromCodePoint(e[1].toLowerCase() === 'x' ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
       return ENTITIES[e.toLowerCase()] ?? m;
@@ -134,7 +134,13 @@ export function assignSlugs(pubs: Unslugged[], legacy: Legacy[], log: (m: string
     if (l) { pinned.set(p, l.slug); unused.delete(l); }
   }
   for (const l of unused) log(`[publications] legacy slug not matched: ${l.slug}`);
-  return pubs.map((p) => ({ ...p, slug: pinned.get(p) ?? slugify(p.title, taken) }));
+  // New slugs are assigned oldest-first (then by id), so an existing paper keeps its URL when a newer one
+  // with the same first three words appears, whatever order the API returns.
+  const fresh = new Map<Unslugged, string>();
+  [...pubs].filter((p) => !pinned.has(p))
+    .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id))
+    .forEach((p) => fresh.set(p, slugify(p.title, taken)));
+  return pubs.map((p) => ({ ...p, slug: pinned.get(p) ?? fresh.get(p)! }));
 }
 
 const overrideKey = (k: string) => (bareDoi(k) ?? k).toLowerCase();
@@ -201,6 +207,7 @@ async function fetchWorks(fetchImpl: typeof fetch): Promise<any[]> {
     url.searchParams.set('filter', `author.orcid:${ME.orcid}`);
     url.searchParams.set('per_page', '200');
     url.searchParams.set('select', SELECT);
+    url.searchParams.set('sort', 'publication_date:desc');
     url.searchParams.set('cursor', cursor);
     const page = await getJson(url, fetchImpl);
     out.push(...(page.results ?? []).map(trimWork));
@@ -231,7 +238,14 @@ export function getPublications(opts: GetOpts = {}): Promise<Publication[]> {
   if (useMemo && memoPubs) return memoPubs;
   const fetchImpl = opts.fetchImpl ?? fetch;
   const log = opts.log ?? console.warn;
-  const run = withCache('openalex-works', () => fetchWorks(fetchImpl), { fallback: [] as any[], dir: opts.dir, log }).then(({ data }) => {
+  const fetchChecked = async () => {
+    const live = await fetchWorks(fetchImpl);
+    const cached = readCache<any[]>('openalex-works', opts.dir);
+    // A much shorter list than last time is almost certainly a partial/broken response: keep the cache.
+    if (cached && live.length < cached.length * 0.8) throw new Error(`OpenAlex returned ${live.length} works, cache has ${cached.length}`);
+    return live;
+  };
+  const run = withCache('openalex-works', fetchChecked, { fallback: [] as any[], dir: opts.dir, log }).then(({ data }) => {
     const normalized = data.map((w) => normalizeWork(w)).filter((p): p is Unslugged => p !== null);
     const slugged = assignSlugs(dedupePreprints(normalized), opts.legacy ?? loadLegacy(), log);
     return applyOverrides(slugged, opts.overrides ?? loadOverrides())

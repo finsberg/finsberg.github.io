@@ -19,6 +19,13 @@ jobs:
           node-version: lts/*
           cache: npm
       - run: npm ci
+      # Keep the newest successfully fetched OpenAlex/GitHub data between runs, so a rate-limited
+      # daily build falls back to yesterday's data rather than the (older) copy committed in git.
+      - uses: actions/cache@v6
+        with:
+          path: src/data/cache
+          key: api-cache-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: api-cache-
       - run: npm test
       - run: npx astro check
       - name: Build (fetches OpenAlex + GitHub data, falls back to the committed cache)
@@ -27,7 +34,6 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
       - run: npm run test:dist
-      - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist

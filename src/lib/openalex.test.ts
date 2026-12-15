@@ -50,6 +50,12 @@ describe('openalex normalize', () => {
     expect(normalizeWork(byId('WSYNTH2'))!.title.startsWith('In vivo estimation')).toBe(true);
   });
 
+  it('stripTags keeps comparison operators in text', () => {
+    const t = 'error of < 2 mmand overlaps > 97%, p < 0.05 and q > 1';
+    expect(stripTags(t)).toBe(t);
+    expect(stripTags('a <mml:math><mml:mi>x</mml:mi></mml:math> b')).toBe('a x b');
+  });
+
   it('rebuildAbstract orders words by position', () => {
     expect(rebuildAbstract({ b: [1], a: [0, 2] })).toBe('a b a');
     expect(rebuildAbstract(null)).toBeNull();
@@ -87,6 +93,17 @@ describe('dedupe and slugs', () => {
     expect(slugify('Mechanical load inhibits tumours', taken)).toBe('mechanical-load-inhibits-2');
     expect(slugify('A study of the heart', new Set())).toBe('a-study-of');
     expect(slugify('Rødt hjerte: ÆØÅ', new Set())).toBe('rødt-hjerte-æøå');
+  });
+
+  it('new slugs do not depend on input order; the older paper keeps the base slug', () => {
+    const older = base({ id: 'W10', title: 'A computational model of X', date: '2027-01-01', year: 2027 });
+    const newer = base({ id: 'W20', title: 'A computational model of Y', date: '2028-01-01', year: 2028 });
+    const slugOf = (pubs: Publication[], id: string) => pubs.find((p) => p.id === id)!.slug;
+    for (const order of [[older, newer], [newer, older]]) {
+      const out = assignSlugs(order, []);
+      expect(slugOf(out, 'W10')).toBe('a-computational-model');
+      expect(slugOf(out, 'W20')).toBe('a-computational-model-2');
+    }
   });
 
   it('assignSlugs pins legacy slug by title', () => {
@@ -165,5 +182,17 @@ describe('projectPublications', () => {
     const pubs = [base({ id: 'a', date: '2020-01-01', projects: ['identiphy'] }), base({ id: 'b', date: '2022-01-01', projects: ['identiphy', 'x'] }), base({ id: 'c', projects: [] })];
     expect(projectPublications(pubs, 'identiphy').map((p) => p.id)).toEqual(['b', 'a']);
     expect(projectPublications(pubs, 'none')).toEqual([]);
+  });
+});
+
+describe('getPublications partial response guard', () => {
+  it('keeps the cache when the live result has far fewer works than the cache', async () => {
+    const dir = mkdtempSync(join(tmpdir(), 'oa-'));
+    const kept = works.filter((w) => normalizeWork(w));
+    writeFileSync(join(dir, 'openalex-works.json'), JSON.stringify(kept));
+    const partial = (async () => new Response(JSON.stringify({ meta: { next_cursor: null }, results: kept.slice(0, 2) }), { status: 200 })) as typeof fetch;
+    const pubs = await getPublications({ fetchImpl: partial, dir, log: () => {}, memo: false, legacy: [], overrides: { overrides: {}, extra: [] } });
+    expect(pubs.length).toBeGreaterThan(5);
+    expect(JSON.parse(readFileSync(join(dir, 'openalex-works.json'), 'utf8'))).toHaveLength(kept.length);
   });
 });
