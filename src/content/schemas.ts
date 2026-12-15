@@ -10,6 +10,8 @@ export const softwareSchema = z.object({
   group: z.enum(GROUP_IDS),
   featured: z.boolean().default(false),
   order: z.number().default(99),
+  /** Logo for the software cards; the package page keeps `video`/`image` when set. */
+  logo: z.string().optional(),
   image: z.string().optional(),
   video: z.string().optional(),
   poster: z.string().optional(),

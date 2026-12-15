@@ -23,20 +23,12 @@
 <g transform="translate(276 272) rotate(-14.9)"><g class="arrow"><line x1="0" y1="0" x2="9.4" y2="0" stroke="rgb(194,112,81)" stroke-width="3" stroke-linecap="round"/><path d="M15.4 0 L6.4 -5 L6.4 5 z" fill="rgb(194,112,81)"/></g></g>
 <g transform="translate(276 310) rotate(-36.0)"><g class="arrow"><line x1="0" y1="0" x2="12.4" y2="0" stroke="rgb(187,103,73)" stroke-width="3" stroke-linecap="round"/><path d="M18.4 0 L9.4 -5 L9.4 5 z" fill="rgb(187,103,73)"/></g></g>
 <g transform="translate(328 190) rotate(51.3)"><g class="arrow"><line x1="0" y1="0" x2="7.8" y2="0" stroke="rgb(198,117,85)" stroke-width="3" stroke-linecap="round"/><path d="M13.8 0 L4.8 -5 L4.8 5 z" fill="rgb(198,117,85)"/></g></g>
-<g transform="translate(328 228) rotate(24.6)"><g class="arrow"><line x1="0" y1="0" x2="3.5" y2="0" stroke="rgb(209,130,96)" stroke-width="3" stroke-linecap="round"/><path d="M9.5 0 L0.5 -5 L0.5 5 z" fill="rgb(209,130,96)"/></g></g>
-<g transform="translate(328 272) rotate(-24.6)"><g class="arrow"><line x1="0" y1="0" x2="3.5" y2="0" stroke="rgb(209,130,96)" stroke-width="3" stroke-linecap="round"/><path d="M9.5 0 L0.5 -5 L0.5 5 z" fill="rgb(209,130,96)"/></g></g>
 <g transform="translate(328 310) rotate(-51.3)"><g class="arrow"><line x1="0" y1="0" x2="7.8" y2="0" stroke="rgb(198,117,85)" stroke-width="3" stroke-linecap="round"/><path d="M13.8 0 L4.8 -5 L4.8 5 z" fill="rgb(198,117,85)"/></g></g>
 <g transform="translate(380 190) rotate(77.5)"><g class="arrow"><line x1="0" y1="0" x2="5.1" y2="0" stroke="rgb(205,126,92)" stroke-width="3" stroke-linecap="round"/><path d="M11.1 0 L2.1 -5 L2.1 5 z" fill="rgb(205,126,92)"/></g></g>
-<circle cx="380" cy="228" r="2.5" fill="#1d1b18" opacity=".5"/>
-<circle cx="380" cy="272" r="2.5" fill="#1d1b18" opacity=".5"/>
 <g transform="translate(380 310) rotate(-77.5)"><g class="arrow"><line x1="0" y1="0" x2="5.1" y2="0" stroke="rgb(205,126,92)" stroke-width="3" stroke-linecap="round"/><path d="M11.1 0 L2.1 -5 L2.1 5 z" fill="rgb(205,126,92)"/></g></g>
 <g transform="translate(432 190) rotate(109.6)"><g class="arrow"><line x1="0" y1="0" x2="5.5" y2="0" stroke="rgb(204,124,91)" stroke-width="3" stroke-linecap="round"/><path d="M11.5 0 L2.5 -5 L2.5 5 z" fill="rgb(204,124,91)"/></g></g>
-<circle cx="432" cy="228" r="2.5" fill="#1d1b18" opacity=".5"/>
-<circle cx="432" cy="272" r="2.5" fill="#1d1b18" opacity=".5"/>
 <g transform="translate(432 310) rotate(-109.6)"><g class="arrow"><line x1="0" y1="0" x2="5.5" y2="0" stroke="rgb(204,124,91)" stroke-width="3" stroke-linecap="round"/><path d="M11.5 0 L2.5 -5 L2.5 5 z" fill="rgb(204,124,91)"/></g></g>
 <g transform="translate(484 190) rotate(133.0)"><g class="arrow"><line x1="0" y1="0" x2="8.8" y2="0" stroke="rgb(196,114,83)" stroke-width="3" stroke-linecap="round"/><path d="M14.8 0 L5.8 -5 L5.8 5 z" fill="rgb(196,114,83)"/></g></g>
-<g transform="translate(484 228) rotate(158.6)"><g class="arrow"><line x1="0" y1="0" x2="4.8" y2="0" stroke="rgb(205,126,93)" stroke-width="3" stroke-linecap="round"/><path d="M10.8 0 L1.8 -5 L1.8 5 z" fill="rgb(205,126,93)"/></g></g>
-<g transform="translate(484 272) rotate(-158.6)"><g class="arrow"><line x1="0" y1="0" x2="4.8" y2="0" stroke="rgb(205,126,93)" stroke-width="3" stroke-linecap="round"/><path d="M10.8 0 L1.8 -5 L1.8 5 z" fill="rgb(205,126,93)"/></g></g>
 <g transform="translate(484 310) rotate(-133.0)"><g class="arrow"><line x1="0" y1="0" x2="8.8" y2="0" stroke="rgb(196,114,83)" stroke-width="3" stroke-linecap="round"/><path d="M14.8 0 L5.8 -5 L5.8 5 z" fill="rgb(196,114,83)"/></g></g>
 <g transform="translate(536 190) rotate(146.5)"><g class="arrow"><line x1="0" y1="0" x2="13.6" y2="0" stroke="rgb(184,100,70)" stroke-width="3" stroke-linecap="round"/><path d="M19.6 0 L10.6 -5 L10.6 5 z" fill="rgb(184,100,70)"/></g></g>
 <g transform="translate(536 228) rotate(166.4)"><g class="arrow"><line x1="0" y1="0" x2="10.8" y2="0" stroke="rgb(191,108,77)" stroke-width="3" stroke-linecap="round"/><path d="M16.8 0 L7.8 -5 L7.8 5 z" fill="rgb(191,108,77)"/></g></g>
@@ -58,6 +50,6 @@
 <rect x="560" y="400" width="170" height="12" rx="6" fill="url(#cb)"/>
 <text x="560" y="436" font-size="13" fill="#6b655c">small</text><text x="730" y="436" text-anchor="end" font-size="13" fill="#6b655c">large</text>
 <text x="645" y="392" text-anchor="middle" font-size="13" fill="#6b655c">displacement</text>
-<text x="70" y="96" font-size="17" font-weight="600" fill="#1d1b18">tissue motion from brightfield video</text>
-<text x="70" y="122" font-size="14" fill="#6b655c">optical-flow displacement field during contraction</text>
+<text x="400" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="40" font-weight="700" fill="#1d1b18" stroke="#fff" stroke-width="9" stroke-linejoin="round" paint-order="stroke">mps-motion</text>
+<text x="70" y="428" font-size="14" fill="#6b655c">optical-flow displacement during contraction</text>
 </svg>

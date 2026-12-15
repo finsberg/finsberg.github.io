@@ -27,7 +27,7 @@ describe('content schemas', () => {
 
   it('every software/*.md parses and references a group in software-groups.yaml', () => {
     const ids = new Set(groups.map((g) => g.id));
-    expect(software.length).toBe(18);
+    expect(software.length).toBe(19);
     for (const s of software) expect(ids.has(s.data.group), s.id).toBe(true);
   });
 

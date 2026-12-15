@@ -3,6 +3,7 @@ title: ap_features
 repo: ComputationalPhysiology/ap_features
 group: single-cell
 projects: [identiphy]
+image: /software/ap_features.svg
 ---
 
 ap_features is package for computing features of action potential traces. This includes chopping, background correction and feature calculations.

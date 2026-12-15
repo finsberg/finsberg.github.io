@@ -35,7 +35,7 @@ const docs = d.docs ?? info?.homepage ?? null;
         <source src={`${d.video}.webm`} type="video/webm" />
         <source src={`${d.video}.mp4`} type="video/mp4" />
       </video>
-    ) : d.image ? <img src={d.image} alt={`${d.title} illustration`} /> : <canvas data-anim={defaultAnim(d.group)} aria-hidden="true"></canvas>}
+    ) : (d.image ?? d.logo) ? <img src={d.image ?? d.logo} alt={`${d.title} illustration`} /> : <canvas data-anim={defaultAnim(d.group)} aria-hidden="true"></canvas>}
   </div>
   <div class="prose"><Content /></div>
   {projects.length > 0 && (

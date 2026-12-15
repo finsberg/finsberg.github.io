@@ -49,7 +49,10 @@ describe('/supervision/', () => {
     for (const l of links) expect(l).toMatch(/^https:\/\/www\.simula\.no\/education\/masters-students\/masters-projects\//);
   });
   it('current students get a badge', () => {
-    expect(page.querySelectorAll('.prose li .badge').length).toBeGreaterThanOrEqual(6);
+    const items = page.querySelectorAll('.prose li');
+    const current = items.filter((li) => /present/i.test(li.text));
+    expect(current.length).toBeGreaterThan(0);
+    for (const li of items) expect(li.querySelector('.badge') !== null, li.text).toBe(current.includes(li));
   });
   it('IN1910 taught 2019–2023', () => {
     expect(page.querySelector('ul.teaching')!.text).toContain('2019–2023');

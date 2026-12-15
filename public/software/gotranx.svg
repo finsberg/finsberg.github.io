@@ -17,7 +17,7 @@
 <path class="flow" d="M153 340 V306" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#ah)"/>
 <path class="flow" d="M280 185 H330" stroke="#1d1b18" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
 <rect x="334" y="90" width="170" height="250" rx="14" fill="#c8442b"/>
-<text x="419" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#fff">gotranx</text>
+<text x="419" y="133" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="30" font-weight="700" fill="#fff">gotranx</text>
 <rect x="352" y="150" width="134" height="46" rx="8" fill="#fff" opacity=".95"/>
 <text x="419" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#1d1b18">parse</text>
 <text x="419" y="187" text-anchor="middle" font-size="11" fill="#6b655c">Lark grammar</text>

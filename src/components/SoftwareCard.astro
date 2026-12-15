@@ -17,7 +17,9 @@ const meta = [
 <article class:list={['sw-card', { compact }]} data-repo={d.repo}>
   {!compact && (
     <a class="media" href={link ? `/software/${entry.id}/` : gh} tabindex="-1" aria-hidden="true">
-      {d.video ? (
+      {d.logo ? (
+        <img src={d.logo} alt="" loading="lazy" decoding="async" />
+      ) : d.video ? (
         <video data-autoplay muted loop playsinline preload="none" poster={d.poster}>
           <source src={`${d.video}.webm`} type="video/webm" />
           <source src={`${d.video}.mp4`} type="video/mp4" />
