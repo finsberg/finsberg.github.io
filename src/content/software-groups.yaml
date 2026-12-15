@@ -1,0 +1,12 @@
+# Order here = order on the site. Add `blurb:` for a one-line intro under a group title.
+- id: tissue
+  title: Cardiac tissue simulation
+- id: single-cell
+  title: Cardiac single cell
+- id: fenics
+  title: FEniCS tools
+- id: heart-on-chip
+  title: Heart-on-chip
+- id: legacy
+  title: Legacy
+  blurb: Earlier packages built on legacy FEniCS, superseded by their FEniCSx successors above.

@@ -1,0 +1,10 @@
+# Curate the automatically fetched publication list (from OpenAlex via ORCID).
+# overrides: keyed by DOI (e.g. 10.1126/science.ads9412) or OpenAlex id (e.g. W1234567890)
+#   hide: true            remove from the site
+#   featured: true        prefer on the homepage
+#   projects: [identiphy] list on a project page
+#   pdf / code: URL       add a PDF or code button
+#   slug: my-slug         pin the URL /publication/<slug>
+# extra: papers OpenAlex does not know about (see README for the fields)
+overrides: {}
+extra: []
