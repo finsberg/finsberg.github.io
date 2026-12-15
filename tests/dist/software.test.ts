@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { loadPage, pageText } from './helpers';
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
+import { DIST, loadPage, pageText } from './helpers';
 
 describe('/software/', () => {
   const page = loadPage('/software/');
@@ -19,12 +21,38 @@ describe('/software/', () => {
   });
 
   it('cards without media get a group animation canvas', () => {
-    expect(page.querySelector('.sw-card[data-repo="ComputationalPhysiology/odezoo"] canvas[data-anim="trace"]')).not.toBeNull();
-    expect(page.querySelector('.sw-card[data-repo="scientificcomputing/scifem"] canvas[data-anim="refine"]')).not.toBeNull();
+    expect(page.querySelector('.sw-card[data-repo="ComputationalPhysiology/ap_features"] canvas[data-anim="trace"]')).not.toBeNull();
+    expect(page.querySelector('.sw-card[data-repo="ComputationalPhysiology/cardiac-geometriesx"] canvas[data-anim="mesh"]')).not.toBeNull();
+  });
+
+  it('cards with an illustration show its SVG', () => {
+    const svgs: Record<string, string> = {
+      'ComputationalPhysiology/odezoo': 'odezoo',
+      'finsberg/gotranx': 'gotranx',
+      'ComputationalPhysiology/crossbridge': 'crossbridge',
+      'scientificcomputing/scifem': 'scifem',
+      'scientificcomputing/io4dolfinx': 'io4dolfinx',
+      'scientificcomputing/dolfinx-adjoint': 'dolfinx-adjoint',
+      'ComputationalPhysiology/mps': 'mps',
+      'ComputationalPhysiology/mps_motion': 'mps-motion',
+    };
+    for (const [repo, name] of Object.entries(svgs)) {
+      const img = page.querySelector(`.sw-card[data-repo="${repo}"] img`);
+      expect(img?.getAttribute('src'), repo).toBe(`/software/${name}.svg`);
+      expect(existsSync(join(DIST, 'software', `${name}.svg`)), name).toBe(true);
+    }
   });
 
   it('has no undefined/null text', () => {
     expect(pageText('/software/')).not.toMatch(/\bundefined\b|\bnull\b|NaN/);
+  });
+});
+
+describe('/software/fenicsx-pulse/', () => {
+  it('shows the 3D-0D biventricular video', () => {
+    const v = loadPage('/software/fenicsx-pulse/').querySelector('video')!;
+    expect(v.getAttribute('poster')).toBe('/software/fenicsx-pulse-poster.jpg');
+    expect(v.querySelectorAll('source').map((s) => s.getAttribute('src'))).toEqual(['/software/fenicsx-pulse.webm', '/software/fenicsx-pulse.mp4']);
   });
 });
 

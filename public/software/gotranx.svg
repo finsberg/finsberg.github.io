@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif">
+<style>.flow { stroke-dasharray: 6 5; animation: flow 1.2s linear infinite; } @keyframes flow { to { stroke-dashoffset: -22; } } @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect width="800" height="500" fill="#fff"/>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1d1b18"/></marker><marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#6b655c"/></marker></defs><rect x="28" y="70" width="250" height="230" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<rect x="28" y="70" width="250" height="34" rx="10" fill="#1d1b18"/><rect x="28" y="92" width="250" height="12" fill="#1d1b18"/>
+<text x="44" y="93" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#fff">model.ode</text>
+<text x="44" y="132" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1d1b18">states(v=-85, m=0, h=0.75)</text>
+<text x="44" y="154" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1d1b18">parameters(g_Na=23, E_Na=54)</text>
+<text x="44" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1d1b18"></text>
+<text x="44" y="198" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#1d1b18">i_Na = g_Na*m**3*h*(v - E_Na)</text>
+<text x="44" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c8442b">dv_dt = -(i_Na + i_K + i_L)</text>
+<text x="44" y="242" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c8442b">dm_dt = (m_inf - m)/tau_m</text>
+<text x="44" y="264" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" fill="#c8442b">dh_dt = (h_inf - h)/tau_h</text>
+<rect x="28" y="340" width="250" height="56" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="44" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1d1b18">model.cellml</text>
+<text x="44" y="385" font-size="12" fill="#6b655c">converted with myokit</text>
+<path class="flow" d="M153 340 V306" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#ah)"/>
+<path class="flow" d="M280 185 H330" stroke="#1d1b18" stroke-width="2.5" fill="none" marker-end="url(#ah)"/>
+<rect x="334" y="90" width="170" height="250" rx="14" fill="#c8442b"/>
+<text x="419" y="128" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#fff">gotranx</text>
+<rect x="352" y="150" width="134" height="46" rx="8" fill="#fff" opacity=".95"/>
+<text x="419" y="170" text-anchor="middle" font-size="14" font-weight="600" fill="#1d1b18">parse</text>
+<text x="419" y="187" text-anchor="middle" font-size="11" fill="#6b655c">Lark grammar</text>
+<path d="M419 196 V212" stroke="#fff" stroke-width="2"/>
+<rect x="352" y="212" width="134" height="46" rx="8" fill="#fff" opacity=".95"/>
+<text x="419" y="232" text-anchor="middle" font-size="14" font-weight="600" fill="#1d1b18">symbolic</text>
+<text x="419" y="249" text-anchor="middle" font-size="11" fill="#6b655c">SymPy</text>
+<path d="M419 258 V274" stroke="#fff" stroke-width="2"/>
+<rect x="352" y="274" width="134" height="46" rx="8" fill="#fff" opacity=".95"/>
+<text x="419" y="294" text-anchor="middle" font-size="14" font-weight="600" fill="#1d1b18">scheme</text>
+<text x="419" y="311" text-anchor="middle" font-size="11" fill="#6b655c">Euler · Rush–Larsen</text>
+<path class="flow" d="M504 215 C 560 215, 560 76, 600 76" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#am)"/>
+<rect x="606" y="52" width="166" height="48" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<text x="622" y="73" font-size="15" font-weight="600" fill="#1d1b18">Python</text>
+<text x="622" y="91" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b655c">model.py</text>
+<path class="flow" d="M504 215 C 560 215, 560 142, 600 142" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#am)"/>
+<rect x="606" y="118" width="166" height="48" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<text x="622" y="139" font-size="15" font-weight="600" fill="#1d1b18">C</text>
+<text x="622" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b655c">model.h</text>
+<path class="flow" d="M504 215 C 560 215, 560 208, 600 208" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#am)"/>
+<rect x="606" y="184" width="166" height="48" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<text x="622" y="205" font-size="15" font-weight="600" fill="#1d1b18">C++</text>
+<text x="622" y="223" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b655c">model.cpp</text>
+<path class="flow" d="M504 215 C 560 215, 560 274, 600 274" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#am)"/>
+<rect x="606" y="250" width="166" height="48" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<text x="622" y="271" font-size="15" font-weight="600" fill="#1d1b18">CUDA</text>
+<text x="622" y="289" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b655c">model.cu</text>
+<path class="flow" d="M504 215 C 560 215, 560 340, 600 340" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#am)"/>
+<rect x="606" y="316" width="166" height="48" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<text x="622" y="337" font-size="15" font-weight="600" fill="#1d1b18">Julia</text>
+<text x="622" y="355" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b655c">model.jl</text>
+<path class="flow" d="M504 215 C 560 215, 560 406, 600 406" stroke="#6b655c" stroke-width="2" fill="none" marker-end="url(#am)"/>
+<rect x="606" y="382" width="166" height="48" rx="10" fill="#fbf8f3" stroke="#e7e0d4" stroke-width="2"/>
+<text x="622" y="403" font-size="15" font-weight="600" fill="#1d1b18">UFL</text>
+<text x="622" y="421" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#6b655c">model_ufl.py</text>
+<text x="400" y="470" text-anchor="middle" font-size="15" fill="#6b655c">write the ODE once, generate solvers for many languages</text>
+</svg>

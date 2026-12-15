@@ -4,5 +4,6 @@ repo: finsberg/fenicsx-pulse
 group: tissue
 featured: true
 order: 1
-image: /software/fenicsx-pulse.webp
+video: /software/fenicsx-pulse
+poster: /software/fenicsx-pulse-poster.jpg
 ---

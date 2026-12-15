@@ -24,7 +24,7 @@ describe('homepage', () => {
     expect(page.querySelectorAll('#home-projects .project-card')).toHaveLength(4);
   });
   it('intro has trace, photo, links and about link', () => {
-    expect(page.querySelector('.intro + canvas[data-anim="trace"], canvas.trace[data-anim="trace"]')).not.toBeNull();
+    expect(page.querySelector('.intro + canvas[data-anim="ecg"], canvas.trace[data-anim="ecg"]')).not.toBeNull();
     expect(page.querySelector('.intro img')!.getAttribute('alt')).toBe('Henrik Finsberg');
     const links = page.querySelectorAll('.intro .links a').map((a) => a.text.trim());
     expect(links).toEqual(expect.arrayContaining(['Google Scholar', 'GitHub', 'ORCID']));

@@ -11,6 +11,12 @@ export function ap(p: number): number {
   return -85;
 }
 
+/** Stylised ECG lead (≈ mV, baseline 0, R peak ≈ 1) for phase in [0, 1): P, QRS and T waves as Gaussians. */
+export function ecg(p: number): number {
+  const g = (mu: number, sigma: number, a: number) => a * Math.exp(-((p - mu) ** 2) / (2 * sigma ** 2));
+  return g(0.12, 0.022, 0.12) + g(0.232, 0.007, -0.1) + g(0.25, 0.008, 1.0) + g(0.268, 0.008, -0.22) + g(0.48, 0.04, 0.3);
+}
+
 export function animationAllowed({ reduced, visible }: { reduced: boolean; visible: boolean }): boolean {
   return !reduced && visible;
 }
@@ -51,13 +57,18 @@ function loop(canvas: HTMLCanvasElement, draw: Draw, { lowRes = 0 } = {}): Anim 
   };
 }
 
+type Wave = { f: (p: number) => number; min: number; max: number };
+const AP_WAVE: Wave = { f: ap, min: -85, max: 40 };
+const ECG_WAVE: Wave = { f: ecg, min: -0.25, max: 1.0 };
+
 /** Sweeping "monitor" trace of repeated action potentials. */
-export function sweepTrace(c: HTMLCanvasElement, o: { color?: string; period?: number; lw?: number } = {}): Anim {
+export function sweepTrace(c: HTMLCanvasElement, o: { color?: string; period?: number; lw?: number; beats?: number } = {}, wave: Wave = AP_WAVE): Anim {
   const period = o.period ?? 1.6;
   return loop(c, (t, ctx, W, H) => {
     const color = o.color ?? cssVar('--accent');
-    const span = 4 * period, head = (t % span) / span;
-    const y = (v: number) => H * 0.85 - ((v + 85) / 125) * H * 0.7;
+    const span = (o.beats ?? 4) * period, head = (t % span) / span;
+    const ap = wave.f;
+    const y = (v: number) => H * 0.85 - ((v - wave.min) / (wave.max - wave.min)) * H * 0.7;
     ctx.clearRect(0, 0, W, H);
     ctx.lineWidth = (o.lw ?? 1.6) * devicePixelRatio;
     ctx.strokeStyle = color;
@@ -77,6 +88,11 @@ export function sweepTrace(c: HTMLCanvasElement, o: { color?: string; period?: n
     ctx.arc(head * W, y(ap(((head * span) % period) / period)), 3.5 * devicePixelRatio, 0, 7);
     ctx.fill();
   });
+}
+
+/** Sweeping ECG monitor trace (the header animation). */
+export function ecgTrace(c: HTMLCanvasElement, o: { color?: string; lw?: number } = {}): Anim {
+  return sweepTrace(c, { period: 1, beats: 5, ...o }, ECG_WAVE);
 }
 
 /** Rotating spiral wave (phase field), blending page background → accent. */
@@ -154,7 +170,7 @@ export function meshRefine(c: HTMLCanvasElement, o: { color?: string } = {}): An
 }
 
 const FACTORIES: Record<string, (c: HTMLCanvasElement) => Anim> = {
-  trace: sweepTrace, wave: waveField, mesh: beatingMesh, refine: meshRefine,
+  trace: (c) => sweepTrace(c), ecg: (c) => ecgTrace(c), wave: waveField, mesh: beatingMesh, refine: meshRefine,
 };
 
 let observer: IntersectionObserver | null = null;
