@@ -1,0 +1,33 @@
+---
+import ThemeToggle from './ThemeToggle.astro';
+
+const items = [
+  { label: 'Research', href: '/projects/' },
+  { label: 'Software', href: '/software/' },
+  { label: 'Publications', href: '/publications/' },
+  { label: 'Talks', href: '/talks/' },
+  { label: 'Supervision', href: '/supervision/' },
+  { label: 'CV', href: '/cv/' },
+];
+const path = Astro.url.pathname;
+const isActive = (href: string) => path.startsWith(href) || (href === '/publications/' && path.startsWith('/publication/'));
+---
+<header class="site-header wrap wide">
+  <a class="brand serif" href="/">H. Finsberg</a>
+  <div class="right">
+    <nav aria-label="Main">
+      {items.map((i) => <a href={i.href} aria-current={isActive(i.href) ? 'page' : undefined}>{i.label}</a>)}
+    </nav>
+    <ThemeToggle />
+  </div>
+</header>
+<style>
+  .site-header { display: flex; justify-content: space-between; align-items: center; padding-top: 24px; padding-bottom: 24px; gap: 16px; flex-wrap: wrap; }
+  .brand { font-size: 21px; color: var(--ink); text-decoration: none; }
+  .right { display: flex; align-items: center; }
+  nav { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 15px; }
+  nav a { color: var(--muted); text-decoration: none; }
+  nav a:hover, nav a[aria-current='page'] { color: var(--ink); }
+  nav a[aria-current='page'] { text-decoration: underline; text-decoration-color: var(--accent); }
+  @media (max-width: 640px) { .right { width: 100%; justify-content: space-between; } nav { gap: 4px 14px; font-size: 14px; } }
+</style>

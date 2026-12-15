@@ -7,3 +7,6 @@ markdown_generator
 .DS_Store
 venv
 .superpowers/
+node_modules/
+dist/
+.astro/
