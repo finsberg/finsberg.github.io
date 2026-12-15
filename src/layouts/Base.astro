@@ -1,0 +1,51 @@
+---
+import { ClientRouter } from 'astro:transitions';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props { title: string; description?: string; wide?: boolean }
+const { title, description = 'Henrik Finsberg: open, reproducible scientific software for simulating the heart.', wide = false } = Astro.props;
+const fullTitle = title === 'Henrik Finsberg' ? title : `${title} · Henrik Finsberg`;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <link rel="icon" href="/images/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png" />
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+    <script is:inline>
+      (function () {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      })();
+    </script>
+    <ClientRouter />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <Header />
+    <main id="main" class:list={['wrap', { wide }]}>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>
+<script>
+  import { autoAnimate, resetAnimations } from '../lib/animations';
+  document.addEventListener('astro:page-load', () => autoAnimate());
+  document.addEventListener('astro:before-swap', () => resetAnimations());
+</script>
+<script is:inline>
+  document.addEventListener('astro:after-swap', function () {
+    var t = localStorage.getItem('theme');
+    if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+  });
+</script>

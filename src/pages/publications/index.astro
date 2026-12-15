@@ -1,0 +1,70 @@
+---
+import Base from '../../layouts/Base.astro';
+import PublicationItem from '../../components/PublicationItem.astro';
+import { getAuthorStats, getPublications } from '../../lib/openalex';
+import { KIND_LABEL, KIND_ORDER } from '../../lib/pubdisplay';
+
+const pubs = await getPublications();
+const stats = await getAuthorStats();
+const years = [...new Set(pubs.map((p) => p.year))].sort((a, b) => b - a);
+const kinds = KIND_ORDER.filter((k) => pubs.some((p) => p.kind === k));
+---
+<Base title="Publications" description="Publications by Henrik Finsberg in computational cardiology and scientific software.">
+  <h1>Publications</h1>
+  <p class="lead">
+    {pubs.length} publications, updated automatically from <a href="https://openalex.org">OpenAlex</a>.
+    Also on <a href="https://scholar.google.com/citations?user=NDPIHoEAAAAJ">Google Scholar</a> and <a href="https://orcid.org/0000-0003-3766-2393">ORCID</a>.
+  </p>
+  {stats.citations > 0 && <p class="stats muted">{stats.citations} citations · h-index {stats.hIndex}</p>}
+  <div class="controls">
+    <div class="filters" role="group" aria-label="Filter by type">
+      <button type="button" data-filter="all" aria-pressed="true">All</button>
+      {kinds.map((k) => <button type="button" data-filter={k} aria-pressed="false">{KIND_LABEL[k]}</button>)}
+    </div>
+    <input type="search" placeholder="Search title, author, venue…" aria-label="Search publications" />
+  </div>
+  <p class="empty muted" hidden>No publications match.</p>
+  {years.map((y) => (
+    <section class="year-group" data-year={y}>
+      <h2 class="year">{y}</h2>
+      <ul>{pubs.filter((p) => p.year === y).map((p) => <PublicationItem pub={p} />)}</ul>
+    </section>
+  ))}
+</Base>
+<style>
+  .stats { font-size: 14px; margin-top: -6px; }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; margin: 28px 0 8px; position: sticky; top: 0; background: var(--bg); padding: 10px 0; z-index: 2; }
+  .filters { display: flex; flex-wrap: wrap; gap: 6px; }
+  .filters button { font: 13px var(--sans); border: 1px solid var(--line); background: none; color: var(--muted); border-radius: 99px; padding: 3px 12px; cursor: pointer; }
+  .filters button[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+  input[type='search'] { font: 14px var(--sans); padding: 6px 12px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); min-width: 240px; flex: 1; max-width: 320px; }
+  ul { padding: 0; margin: 0; }
+  .year { font-size: 22px; margin: 36px 0 4px; color: var(--muted); }
+</style>
+<script>
+  function init() {
+    const root = document.querySelector<HTMLElement>('.controls');
+    if (!root) return;
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('.filters button')];
+    const input = root.querySelector<HTMLInputElement>('input[type=search]')!;
+    let kind = 'all';
+    const apply = () => {
+      const q = input.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      document.querySelectorAll<HTMLElement>('li.pub').forEach((li) => {
+        const ok = (kind === 'all' || li.dataset.kind === kind) && q.every((w) => li.dataset.search!.includes(w));
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      document.querySelectorAll<HTMLElement>('.year-group').forEach((s) => { s.hidden = !s.querySelector('li.pub:not([hidden])'); });
+      document.querySelector<HTMLElement>('.empty')!.hidden = shown > 0;
+    };
+    buttons.forEach((b) => b.addEventListener('click', () => {
+      kind = b.dataset.filter!;
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      apply();
+    }));
+    input.addEventListener('input', apply);
+  }
+  document.addEventListener('astro:page-load', init);
+</script>

@@ -1,0 +1,31 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { talkPath } from '../../lib/talks';
+
+export async function getStaticPaths() {
+  const talks = await getCollection('talks', (t) => !(import.meta.env.PROD && t.data.draft));
+  return talks.map((talk) => ({ params: { slug: talkPath(talk).replace(/^\/talks\//, '') }, props: { talk } }));
+}
+const { talk } = Astro.props;
+const d = talk.data;
+const { Content } = await render(talk);
+const date = d.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+---
+<Base title={d.title} description={`${d.title}, ${d.venue}`}>
+  <p class="muted crumbs"><a href="/talks/">Talks</a> · <span class="badge">{d.type}</span></p>
+  <h1>{d.title}</h1>
+  <p class="muted">{date} · {d.venue}{d.location && <> · {d.location}</>}</p>
+  {d.coauthors && <p class="muted">With {d.coauthors}</p>}
+  <p>
+    {d.slides && <a class="btn" href={d.slides}>Slides</a>}
+    {d.video && <a class="btn" href={d.video}>Video</a>}
+    {d.url && <a class="btn" href={d.url}>Link</a>}
+  </p>
+  <div class="prose"><Content /></div>
+  <p><a href="/talks/">← All talks</a></p>
+</Base>
+<style>
+  .crumbs { font-size: 14px; margin: 24px 0 4px; }
+  .crumbs .badge { margin-left: 2px; }
+</style>

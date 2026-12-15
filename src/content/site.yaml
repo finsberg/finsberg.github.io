@@ -1,0 +1,12 @@
+name: Henrik Finsberg
+shortName: H. Finsberg
+role: Chief Research Engineer · Computational Physiology · Simula Research Laboratory
+statement: I build open, reproducible scientific software for simulating the heart, from single cells to whole organs.
+# TODO Henrik: copy your address from author.email in the old _config.yml (leave empty to hide the Email link)
+email:
+links:
+  scholar: https://scholar.google.com/citations?user=NDPIHoEAAAAJ
+  github: https://github.com/finsberg
+  orcid: https://orcid.org/0000-0003-3766-2393
+  linkedin: https://www.linkedin.com/in/henrik-finsberg-51664b53/
+  researchgate: https://www.researchgate.net/profile/Henrik-Finsberg

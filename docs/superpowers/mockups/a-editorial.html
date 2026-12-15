@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A · Editorial</title>
+<style>
+:root{--bg:#fbf8f3;--ink:#1d1b18;--muted:#6b655c;--line:#e7e0d4;--accent:#c8442b}
+@media (prefers-color-scheme:dark){:root{--bg:#141311;--ink:#efe9df;--muted:#9c958a;--line:#2a2824;--accent:#ff7a59}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.serif{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif}
+.wrap{max-width:860px;margin:0 auto;padding:0 28px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:26px 0;font-size:15px}
+nav .links a{margin-left:22px;color:var(--muted);text-decoration:none}nav .links a:hover{color:var(--ink)}
+.hero{display:grid;grid-template-columns:170px 1fr;gap:40px;align-items:center;padding:48px 0 20px}
+.hero img{width:170px;height:170px;object-fit:cover;object-position:top;border-radius:50%;filter:saturate(.9)}
+h1{font-size:54px;line-height:1.05;margin:0 0 10px;font-weight:500;letter-spacing:-.01em}
+.role{color:var(--muted);margin:0 0 16px}
+.lead{font-size:20px;margin:0}
+.icons{margin-top:18px;display:flex;gap:16px;font-size:14px}.icons a{color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor}
+canvas.trace{width:100%;height:70px;display:block;margin:26px 0 10px}
+h2{font-size:28px;font-weight:500;margin:64px 0 18px;display:flex;justify-content:space-between;align-items:baseline}
+h2 a{font:14px system-ui;color:var(--muted)}
+.pub{display:grid;grid-template-columns:64px 1fr;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.pub .y{color:var(--muted);font-variant-numeric:tabular-nums}.pub .t{font-size:18px}.pub .m{color:var(--muted);font-size:14px}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:99px;border:1px solid var(--line);margin-left:6px;color:var(--muted)}
+.tag.hot{border-color:var(--accent);color:var(--accent)}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--bg) 92%,var(--ink))}
+.card canvas{width:100%;height:150px;display:block}
+.card div{padding:14px 16px}.card b{font-family:ui-monospace,monospace;font-size:15px}.card p{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.card small{color:var(--muted);font-size:12px}
+footer{margin:80px 0 40px;color:var(--muted);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+</style></head><body>
+<div class="wrap">
+<nav><span class="serif" style="font-size:20px">H. Finsberg</span><span class="links"><a>Research</a><a>Publications</a><a>Software</a><a>Talks</a><a>Teaching</a><a>CV</a></span></nav>
+<section class="hero">
+  <img src="profile.png" alt="">
+  <div>
+    <h1 class="serif">Henrik Finsberg</h1>
+    <p class="role">Chief Research Engineer · Computational Physiology · Simula Research Laboratory</p>
+    <p class="lead serif">I build open, reproducible scientific software for simulating the heart, from single cells to whole organs.</p>
+    <div class="icons"><a>Google Scholar</a><a>GitHub</a><a>ORCID</a><a>Email</a></div>
+  </div>
+</section>
+<canvas class="trace" id="tr"></canvas>
+
+<h2 class="serif">Recent publications <a>All 37 →</a></h2>
+<div class="pub"><span class="y">2026</span><div><div class="t serif">Mechanical load inhibits cancer growth in mouse and human hearts</div><div class="m">… H. Finsberg … · <i>Science</i> <span class="tag hot">Science</span></div></div></div>
+<div class="pub"><span class="y">2026</span><div><div class="t serif">Comparative Stability Analysis of Stress- and Strain-Driven Growth Laws with Neumann boundary conditions</div><div class="m">In review <span class="tag">PDF</span><span class="tag">DOI</span></div></div></div>
+<div class="pub"><span class="y">2026</span><div><div class="t serif">Drug Proarrhythmic Evaluation in a High Throughput Cardiac New Approach Methodology</div><div class="m">In review <span class="tag">PDF</span></div></div></div>
+<div class="pub"><span class="y">2026</span><div><div class="t serif">Statistical Atlas-Based Surrogate Model of Biventricular Wall Mechanics</div><div class="m">A. Robles, R. Konanur, A. Qi, <b>H. Finsberg</b>, J. Sundnes, A. D. McCulloch · bioRxiv <span class="tag">PDF</span></div></div></div>
+
+<h2 class="serif">Software <a>GitHub →</a></h2>
+<div class="sw">
+  <div class="card"><canvas data-k="wave"></canvas><div><b>fenics_beat</b><p>Cardiac electrophysiology solver</p><small>★ 24 · Python · updated 3 days ago</small></div></div>
+  <div class="card"><canvas data-k="mesh"></canvas><div><b>simcardems</b><p>Simula Cardiac ElectroMechanics Solver</p><small>★ 31 · Python · updated 2 weeks ago</small></div></div>
+  <div class="card"><canvas data-k="trace"></canvas><div><b>ap_features</b><p>Features of action potential traces</p><small>★ 9 · Python · updated 1 month ago</small></div></div>
+</div>
+<footer>Star counts are placeholders. Card animations stand in for your real demo videos.</footer>
+</div>
+<script src="ap.js"></script>
+<script>
+const dark = matchMedia('(prefers-color-scheme:dark)').matches, acc = getComputedStyle(document.documentElement).getPropertyValue('--accent').trim();
+sweepTrace(document.getElementById('tr'), { color: acc, lw: 1.6 });
+document.querySelectorAll('.card canvas').forEach(c => {
+  const k = c.dataset.k;
+  if (k === 'wave') waveField(c, { hue: 5, dark }); else if (k === 'mesh') beatingMesh(c, { color: acc }); else sweepTrace(c, { color: acc, period: 1 });
+});
+</script>
+</body></html>

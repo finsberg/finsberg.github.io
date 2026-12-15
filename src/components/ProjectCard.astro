@@ -1,0 +1,19 @@
+---
+interface Props { id: string; title: string; short: string; period?: string; partners: string[]; status: 'active' | 'completed' }
+const { id, title, short, period, partners, status } = Astro.props;
+---
+<a class="project-card" href={`/projects/${id}/`} data-status={status}>
+  <h3 class="serif">{title}</h3>
+  <p>{short}</p>
+  {(period || partners.length > 0) && (
+    <small>{[period, partners.slice(0, 3).join(', ') + (partners.length > 3 ? ' …' : '')].filter(Boolean).join(' · ')}</small>
+  )}
+</a>
+<style>
+  .project-card { display: block; padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); color: var(--ink); text-decoration: none; transition: border-color .2s, transform .2s; }
+  .project-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  h3 { margin: 0 0 6px; font-size: 20px; line-height: 1.25; }
+  p { margin: 0 0 8px; font-size: 15px; color: var(--muted); line-height: 1.5; }
+  small { font-size: 12px; color: var(--muted); }
+  [data-status='completed'] h3 { color: var(--muted); }
+</style>

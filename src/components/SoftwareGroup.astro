@@ -1,0 +1,27 @@
+---
+import type { RepoInfo } from '../lib/github';
+import type { Group, SoftwareEntry } from '../lib/software';
+import SoftwareCard from './SoftwareCard.astro';
+
+interface Props { group: Group; entries: SoftwareEntry[]; repos: Record<string, RepoInfo>; rest?: SoftwareEntry[]; heading?: 'h2' | 'h3' }
+const { group, entries, repos, rest = [], heading = 'h2' } = Astro.props;
+const H = heading;
+---
+<section class="sw-group" id={group.id}>
+  <H class="group-title">{group.title}</H>
+  {group.blurb && <p class="muted blurb">{group.blurb}</p>}
+  <div class="grid">
+    {entries.map((e) => <SoftwareCard entry={e} info={repos[e.data.repo]} />)}
+  </div>
+  {rest.length > 0 && (
+    <p class="also">Also: {rest.map((e, i) => <>{i > 0 && ' · '}<a class="mono" href={`/software/${e.id}/`}>{e.data.title}</a></>)}</p>
+  )}
+</section>
+<style>
+  .sw-group { margin-bottom: 36px; }
+  .group-title { font-size: 21px; margin: 28px 0 12px; }
+  .blurb { margin: -4px 0 14px; font-size: 15px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 18px; }
+  .also { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+  .also a { font-size: 13px; }
+</style>

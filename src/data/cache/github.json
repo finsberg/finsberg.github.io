@@ -1,0 +1,236 @@
+{
+  "ComputationalPhysiology/ap_features": {
+    "description": "Package to compute features of traces from action potential models",
+    "homepage": "https://computationalphysiology.github.io/ap_features/",
+    "latestRelease": {
+      "date": "2026-01-14T10:09:26Z",
+      "tag": "v2026.0.0",
+      "url": "https://github.com/ComputationalPhysiology/ap_features/releases/tag/v2026.0.0"
+    },
+    "pushedAt": "2026-12-14T20:25:11Z",
+    "repo": "ComputationalPhysiology/ap_features",
+    "stars": 8,
+    "url": "https://github.com/ComputationalPhysiology/ap_features"
+  },
+  "ComputationalPhysiology/cardiac-coordinates": {
+    "description": null,
+    "homepage": "https://computationalphysiology.github.io/cardiac-coordinates/",
+    "latestRelease": {
+      "date": "2026-12-15T18:19:08Z",
+      "tag": "v0.4.0",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-coordinates/releases/tag/v0.4.0"
+    },
+    "pushedAt": "2026-12-15T18:17:47Z",
+    "repo": "ComputationalPhysiology/cardiac-coordinates",
+    "stars": 0,
+    "url": "https://github.com/ComputationalPhysiology/cardiac-coordinates"
+  },
+  "ComputationalPhysiology/cardiac-geometriesx": {
+    "description": "Cardiac-geometries for dolfinx",
+    "homepage": "https://computationalphysiology.github.io/cardiac-geometriesx/",
+    "latestRelease": {
+      "date": "2026-12-14T16:23:03Z",
+      "tag": "v0.26.1",
+      "url": "https://github.com/ComputationalPhysiology/cardiac-geometriesx/releases/tag/v0.26.1"
+    },
+    "pushedAt": "2026-12-14T16:22:50Z",
+    "repo": "ComputationalPhysiology/cardiac-geometriesx",
+    "stars": 6,
+    "url": "https://github.com/ComputationalPhysiology/cardiac-geometriesx"
+  },
+  "ComputationalPhysiology/crossbridge": {
+    "description": "Cardiac Crossbridge models",
+    "homepage": "https://computationalphysiology.github.io/crossbridge/",
+    "latestRelease": {
+      "date": "2026-12-13T08:17:51Z",
+      "tag": "v0.9.0",
+      "url": "https://github.com/ComputationalPhysiology/crossbridge/releases/tag/v0.9.0"
+    },
+    "pushedAt": "2026-12-13T08:17:43Z",
+    "repo": "ComputationalPhysiology/crossbridge",
+    "stars": 0,
+    "url": "https://github.com/ComputationalPhysiology/crossbridge"
+  },
+  "ComputationalPhysiology/mps": {
+    "description": "Tools for working with mps files",
+    "homepage": "https://computationalphysiology.github.io/mps",
+    "latestRelease": {
+      "date": "2026-12-02T16:41:06Z",
+      "tag": "v2027.0.0",
+      "url": "https://github.com/ComputationalPhysiology/mps/releases/tag/v2027.0.0"
+    },
+    "pushedAt": "2026-12-14T20:25:20Z",
+    "repo": "ComputationalPhysiology/mps",
+    "stars": 4,
+    "url": "https://github.com/ComputationalPhysiology/mps"
+  },
+  "ComputationalPhysiology/mps_motion": {
+    "description": "Library for tracking motion in cardiac mps data",
+    "homepage": "https://computationalphysiology.github.io/mps_motion/",
+    "latestRelease": {
+      "date": "2026-12-02T16:29:20Z",
+      "tag": "v0.6.0",
+      "url": "https://github.com/ComputationalPhysiology/mps_motion/releases/tag/v0.6.0"
+    },
+    "pushedAt": "2026-12-14T20:25:19Z",
+    "repo": "ComputationalPhysiology/mps_motion",
+    "stars": 1,
+    "url": "https://github.com/ComputationalPhysiology/mps_motion"
+  },
+  "ComputationalPhysiology/odezoo": {
+    "description": null,
+    "homepage": "https://computationalphysiology.github.io/odezoo/",
+    "latestRelease": {
+      "date": "2026-12-09T10:27:17Z",
+      "tag": "v0.4.0",
+      "url": "https://github.com/ComputationalPhysiology/odezoo/releases/tag/v0.4.0"
+    },
+    "pushedAt": "2026-12-09T10:27:08Z",
+    "repo": "ComputationalPhysiology/odezoo",
+    "stars": 0,
+    "url": "https://github.com/ComputationalPhysiology/odezoo"
+  },
+  "ComputationalPhysiology/simcardems": {
+    "description": "Simula Cardiac ElectroMechanics Solver",
+    "homepage": "http://computationalphysiology.github.io/simcardems",
+    "latestRelease": {
+      "date": "2023-10-26T10:08:30Z",
+      "tag": "v2023.7.1",
+      "url": "https://github.com/ComputationalPhysiology/simcardems/releases/tag/v2023.7.1"
+    },
+    "pushedAt": "2026-10-18T07:13:42Z",
+    "repo": "ComputationalPhysiology/simcardems",
+    "stars": 17,
+    "url": "https://github.com/ComputationalPhysiology/simcardems"
+  },
+  "ComputationalPhysiology/simcardemsx": {
+    "description": null,
+    "homepage": "https://computationalphysiology.github.io/simcardemsx/",
+    "latestRelease": {
+      "date": "2026-12-14T20:38:12Z",
+      "tag": "v0.5.0",
+      "url": "https://github.com/ComputationalPhysiology/simcardemsx/releases/tag/v0.5.0"
+    },
+    "pushedAt": "2026-12-15T13:14:51Z",
+    "repo": "ComputationalPhysiology/simcardemsx",
+    "stars": 3,
+    "url": "https://github.com/ComputationalPhysiology/simcardemsx"
+  },
+  "ComputationalPhysiology/ukb-atlas": {
+    "description": "Generate meshes from UK Biobank atlas",
+    "homepage": "https://computationalphysiology.github.io/ukb-atlas/",
+    "latestRelease": {
+      "date": "2026-11-23T13:37:14Z",
+      "tag": "v2.2.1",
+      "url": "https://github.com/ComputationalPhysiology/ukb-atlas/releases/tag/v2.2.1"
+    },
+    "pushedAt": "2026-12-14T20:25:31Z",
+    "repo": "ComputationalPhysiology/ukb-atlas",
+    "stars": 5,
+    "url": "https://github.com/ComputationalPhysiology/ukb-atlas"
+  },
+  "finsberg/fenics-beat": {
+    "description": "Cardiac electrophysiology solver",
+    "homepage": "https://finsberg.github.io/fenics-beat/",
+    "latestRelease": {
+      "date": "2024-08-17T07:45:53Z",
+      "tag": "v0.1.1",
+      "url": "https://github.com/finsberg/fenics-beat/releases/tag/v0.1.1"
+    },
+    "pushedAt": "2026-10-16T10:41:24Z",
+    "repo": "finsberg/fenics-beat",
+    "stars": 8,
+    "url": "https://github.com/finsberg/fenics-beat"
+  },
+  "finsberg/fenicsx-beat": {
+    "description": "Cardiac Electrophysiology solver in FEniCSx",
+    "homepage": "https://finsberg.github.io/fenicsx-beat/",
+    "latestRelease": {
+      "date": "2026-12-15T12:50:39Z",
+      "tag": "v0.17.2",
+      "url": "https://github.com/finsberg/fenicsx-beat/releases/tag/v0.17.2"
+    },
+    "pushedAt": "2026-12-15T13:38:47Z",
+    "repo": "finsberg/fenicsx-beat",
+    "stars": 15,
+    "url": "https://github.com/finsberg/fenicsx-beat"
+  },
+  "finsberg/fenicsx-ldrb": {
+    "description": "About A software for assigning myocardial fiber orientations based on the Laplace Dirichlet Ruled-Based algorithm",
+    "homepage": "https://finsberg.github.io/fenicsx-ldrb/",
+    "latestRelease": {
+      "date": "2026-12-12T15:23:17Z",
+      "tag": "v0.6.0",
+      "url": "https://github.com/finsberg/fenicsx-ldrb/releases/tag/v0.6.0"
+    },
+    "pushedAt": "2026-12-14T23:59:39Z",
+    "repo": "finsberg/fenicsx-ldrb",
+    "stars": 4,
+    "url": "https://github.com/finsberg/fenicsx-ldrb"
+  },
+  "finsberg/fenicsx-pulse": {
+    "description": "Next generation cardiac mechanics solver based on FEniCSx",
+    "homepage": "https://finsberg.github.io/fenicsx-pulse/",
+    "latestRelease": {
+      "date": "2026-12-14T12:08:02Z",
+      "tag": "v0.14.0",
+      "url": "https://github.com/finsberg/fenicsx-pulse/releases/tag/v0.14.0"
+    },
+    "pushedAt": "2026-12-15T00:35:07Z",
+    "repo": "finsberg/fenicsx-pulse",
+    "stars": 13,
+    "url": "https://github.com/finsberg/fenicsx-pulse"
+  },
+  "finsberg/gotranx": {
+    "description": "Next generation ODE translator",
+    "homepage": "https://finsberg.github.io/gotranx",
+    "latestRelease": {
+      "date": "2026-11-24T16:20:28Z",
+      "tag": "v2.11.0",
+      "url": "https://github.com/finsberg/gotranx/releases/tag/v2.11.0"
+    },
+    "pushedAt": "2026-12-14T21:22:31Z",
+    "repo": "finsberg/gotranx",
+    "stars": 15,
+    "url": "https://github.com/finsberg/gotranx"
+  },
+  "scientificcomputing/dolfinx-adjoint": {
+    "description": "Adjoint framework for DOLFINx",
+    "homepage": "http://scientificcomputing.github.io/dolfinx-adjoint/",
+    "latestRelease": {
+      "date": "2026-11-02T08:14:29Z",
+      "tag": "v0.4.1",
+      "url": "https://github.com/scientificcomputing/dolfinx-adjoint/releases/tag/v0.4.1"
+    },
+    "pushedAt": "2026-11-09T06:48:32Z",
+    "repo": "scientificcomputing/dolfinx-adjoint",
+    "stars": 18,
+    "url": "https://github.com/scientificcomputing/dolfinx-adjoint"
+  },
+  "scientificcomputing/io4dolfinx": {
+    "description": "Input/Output for dolfinx",
+    "homepage": "https://scientificcomputing.github.io/io4dolfinx/",
+    "latestRelease": {
+      "date": "2026-12-12T12:59:40Z",
+      "tag": "v2.4.0",
+      "url": "https://github.com/scientificcomputing/io4dolfinx/releases/tag/v2.4.0"
+    },
+    "pushedAt": "2026-12-14T17:25:26Z",
+    "repo": "scientificcomputing/io4dolfinx",
+    "stars": 10,
+    "url": "https://github.com/scientificcomputing/io4dolfinx"
+  },
+  "scientificcomputing/scifem": {
+    "description": "Scientific finite element toolbox",
+    "homepage": "https://scientificcomputing.github.io/scifem/",
+    "latestRelease": {
+      "date": "2026-12-15T15:41:50Z",
+      "tag": "v0.28.0",
+      "url": "https://github.com/scientificcomputing/scifem/releases/tag/v0.28.0"
+    },
+    "pushedAt": "2026-12-15T18:53:29Z",
+    "repo": "scientificcomputing/scifem",
+    "stars": 44,
+    "url": "https://github.com/scientificcomputing/scifem"
+  }
+}

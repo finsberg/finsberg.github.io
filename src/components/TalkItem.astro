@@ -1,0 +1,29 @@
+---
+import { talkPath, type TalkEntry } from '../lib/talks';
+interface Props { talk: TalkEntry; showDate?: boolean }
+const { talk, showDate = true } = Astro.props;
+const d = talk.data;
+const date = d.date.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+---
+<li class="talk">
+  {showDate && <span class="when">{date}</span>}
+  <div>
+    <a class="title serif" href={`${talkPath(talk)}/`}>{d.title}</a>
+    <div class="meta">
+      {d.venue}{d.location && <> · {d.location}</>}
+      <span class="badge">{d.type}</span>
+      {d.slides && <a class="btn" href={d.slides}>Slides</a>}
+      {d.video && <a class="btn" href={d.video}>Video</a>}
+      {d.url && <a class="btn" href={d.url}>Link</a>}
+    </div>
+  </div>
+</li>
+<style>
+  .talk { list-style: none; display: grid; grid-template-columns: 100px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+  .when { color: var(--muted); font-size: 14px; padding-top: 3px; font-variant-numeric: tabular-nums; }
+  .title { font-size: 18px; line-height: 1.35; color: var(--ink); text-decoration: none; }
+  .title:hover { color: var(--accent); }
+  .meta { font-size: 14px; color: var(--muted); margin-top: 3px; display: flex; flex-wrap: wrap; gap: 4px 6px; align-items: center; }
+  .meta .badge { margin-left: 4px; }
+  @media (max-width: 560px) { .talk { grid-template-columns: 1fr; gap: 2px; } }
+</style>

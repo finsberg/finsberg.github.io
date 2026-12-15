@@ -1,0 +1,41 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getPublications, type Publication } from '../../lib/openalex';
+import { KIND_LABEL } from '../../lib/pubdisplay';
+
+export async function getStaticPaths() {
+  return (await getPublications()).map((pub) => ({ params: { slug: pub.slug }, props: { pub } }));
+}
+const { pub } = Astro.props as { pub: Publication };
+const date = new Date(pub.date).toLocaleDateString('en-GB', { year: 'numeric', month: 'long', day: pub.date.endsWith('-01-01') ? undefined : 'numeric' });
+---
+<Base title={pub.title} description={pub.abstract?.slice(0, 200) ?? pub.title}>
+  <p class="muted crumbs"><a href="/publications/">Publications</a> · {KIND_LABEL[pub.kind]}</p>
+  <h1 class="ptitle">{pub.title}</h1>
+  {pub.authors.length > 0 && (
+    <p class="authors">{pub.authors.map((a, i) => <>{i > 0 && ', '}{a.isMe ? <strong>{a.name}</strong> : a.name}</>)}</p>
+  )}
+  <p class="muted">{pub.venue && <><i>{pub.venue}</i> · </>}{date}{pub.citations > 0 && <> · {pub.citations} citation{pub.citations === 1 ? '' : 's'}</>}</p>
+  <p class="buttons">
+    {pub.pdf && <a class="btn" href={pub.pdf}>PDF</a>}
+    {pub.doi ? <a class="btn" href={`https://doi.org/${pub.doi}`}>DOI: {pub.doi}</a> : <a class="btn" href={pub.url}>Link</a>}
+    {pub.preprintUrl && <a class="btn" href={pub.preprintUrl}>Preprint</a>}
+    {pub.code && <a class="btn" href={pub.code}>Code</a>}
+  </p>
+  {pub.abstract && (
+    <section>
+      <h2>Abstract</h2>
+      <p class="abstract prose">{pub.abstract}</p>
+    </section>
+  )}
+  <p><a href="/publications/">← All publications</a></p>
+</Base>
+<style>
+  .crumbs { font-size: 14px; margin: 24px 0 4px; }
+  .ptitle { font-size: clamp(28px, 4.5vw, 40px); line-height: 1.15; }
+  .authors { color: var(--muted); }
+  .authors strong { color: var(--ink); font-weight: 600; }
+  .buttons { margin: 16px 0 8px; }
+  h2 { font-size: 22px; margin-top: 36px; }
+  .abstract { font-family: var(--serif); font-size: 18px; line-height: 1.65; }
+</style>

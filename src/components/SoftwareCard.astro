@@ -1,0 +1,58 @@
+---
+import type { RepoInfo } from '../lib/github';
+import { defaultAnim, excerpt, relativeTime, type SoftwareEntry } from '../lib/software';
+
+interface Props { entry: SoftwareEntry; info?: RepoInfo; compact?: boolean; link?: boolean }
+const { entry, info, compact = false, link = true } = Astro.props;
+const d = entry.data;
+const blurb = excerpt(entry.body) ?? info?.description ?? null;
+const docs = d.docs ?? info?.homepage ?? null;
+const gh = `https://github.com/${d.repo}`;
+const meta = [
+  info && info.stars > 0 ? `★ ${info.stars}` : null,
+  info?.latestRelease?.tag ?? null,
+  info?.pushedAt ? `updated ${relativeTime(info.pushedAt)}` : null,
+].filter(Boolean);
+---
+<article class:list={['sw-card', { compact }]} data-repo={d.repo}>
+  {!compact && (
+    <a class="media" href={link ? `/software/${entry.id}/` : gh} tabindex="-1" aria-hidden="true">
+      {d.video ? (
+        <video data-autoplay muted loop playsinline preload="none" poster={d.poster}>
+          <source src={`${d.video}.webm`} type="video/webm" />
+          <source src={`${d.video}.mp4`} type="video/mp4" />
+        </video>
+      ) : d.image ? (
+        <img src={d.image} alt="" loading="lazy" decoding="async" />
+      ) : (
+        <canvas data-anim={defaultAnim(d.group)}></canvas>
+      )}
+    </a>
+  )}
+  <div class="body">
+    <h3><a href={link ? `/software/${entry.id}/` : gh} class="mono">{d.title}</a></h3>
+    {blurb && <p>{blurb}</p>}
+    <div class="foot">
+      {meta.length > 0 && <small>{meta.join(' · ')}</small>}
+      <span class="links">
+        {docs && <a class="btn" href={docs}>Docs</a>}
+        <a class="btn" href={gh}>GitHub</a>
+      </span>
+    </div>
+  </div>
+</article>
+<style>
+  .sw-card { border: 1px solid var(--line); border-radius: 14px; overflow: hidden; background: var(--card); display: flex; flex-direction: column; }
+  .media { display: block; aspect-ratio: 16 / 10; background: var(--bg); border-bottom: 1px solid var(--line); overflow: hidden; }
+  .media video, .media img, .media canvas { width: 100%; height: 100%; display: block; object-fit: contain; }
+  .media img { background: #fff; }
+  .body { padding: 14px 16px 14px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+  h3 { margin: 0; font-size: 16px; }
+  h3 a { color: var(--ink); text-decoration: none; }
+  h3 a:hover { color: var(--accent); }
+  p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.5; }
+  .foot { margin-top: auto; padding-top: 6px; display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+  small { color: var(--muted); font-size: 12px; }
+  .links .btn:last-child { margin-right: 0; }
+  .compact .body { padding: 12px 14px; }
+</style>

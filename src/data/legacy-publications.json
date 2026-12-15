@@ -1,0 +1,187 @@
+[
+  {
+    "slug": "2023-smart",
+    "title": "A cell-based framework for modeling cardiac mechanics",
+    "date": "2023-01-05"
+  },
+  {
+    "slug": "a-computational-study-of",
+    "title": "A computational study of right ventricular mechanics in a rat model of pulmonary arterial hypertension",
+    "date": "2024-3-11"
+  },
+  {
+    "slug": "a-software-benchmark-for",
+    "title": "A software benchmark for cardiac elastodynamics",
+    "date": "2025-2-15"
+  },
+  {
+    "slug": "automatic-motion-estimation",
+    "title": "Automatic motion estimation with applications to hiPSC-CMs",
+    "date": "2024-6-30"
+  },
+  {
+    "slug": "cardiac-3d-electromechanical",
+    "title": "Cardiac 3D electromechanical tissue simulations for cardiac safety analysis",
+    "date": "2025-5-1"
+  },
+  {
+    "slug": "comparative-stability",
+    "title": "Comparative Stability Analysis of Stress-and Strain-Driven Growth Laws with Neumann boundary conditions",
+    "date": "2026-5-28"
+  },
+  {
+    "slug": "computational-quantification-of",
+    "title": "Computational quantification of patient-specific changes in ventricular dynamics associated with pulmonary hypertension",
+    "date": "2019-12-01"
+  },
+  {
+    "slug": "drug-proarrhythmic-evaluation",
+    "title": "Drug Proarrhythmic Evaluation in a High Throughput Cardiac New Approach Methodology",
+    "date": "2026-5-13"
+  },
+  {
+    "slug": "efficient-estimation-of",
+    "title": "Efficient estimation of personalized biventricular mechanical function employing gradient‐based optimization",
+    "date": "2018-4-22"
+  },
+  {
+    "slug": "estimating-cardiac-contraction",
+    "title": "Estimating cardiac contraction through high resolution data assimilation of a personalized mechanical model",
+    "date": "2018-01-01"
+  },
+  {
+    "slug": "estimation-of-active-tension",
+    "title": "Estimation of Active Tension in Cardiac Microtissues by Solving a PDE‐Constrained Optimization Problem",
+    "date": "2025-4-24"
+  },
+  {
+    "slug": "fenicsx-beat-an-open-source",
+    "title": "fenicsx-beat-An Open Source Simulation Framework for Cardiac Electrophysiology",
+    "date": "2025-10-9"
+  },
+  {
+    "slug": "gotranx:-general-ode",
+    "title": "gotranx: General ODE translator",
+    "date": "2024-10-17"
+  },
+  {
+    "slug": "growth-and-remodelling",
+    "title": "Growth and Remodelling Package in FEniCSx",
+    "date": "2026-3-2"
+  },
+  {
+    "slug": "heart-muscle-microphysiological",
+    "title": "Heart muscle microphysiological system for cardiac liability prediction of repurposed COVID-19 therapeutics",
+    "date": "2021-08-04"
+  },
+  {
+    "slug": "high‐resolution-data-assimilation",
+    "title": "High‐resolution data assimilation of cardiac mechanics applied to a dyssynchronous ventricle",
+    "date": "2017-4-2"
+  },
+  {
+    "slug": "human-induced-pluripotent",
+    "title": "Human induced pluripotent stem cell-derived cardiomyocytes and their use in a cardiac organ-on-a-chip to assay electrophysiology, calcium and contractility",
+    "date": "2025-4-7"
+  },
+  {
+    "slug": "impact-of-segregation-scheme",
+    "title": "Impact of Segregation Scheme on Performance of a Strongly Coupled Cardiac Electromechanical Solver",
+    "date": "2025-02-10"
+  },
+  {
+    "slug": "improved-computational-identification",
+    "title": "Improved computational identification of drug response using optical measurements of human stem cell derived cardiomyocytes in microphysiological systems",
+    "date": "2020-02-12"
+  },
+  {
+    "slug": "in-vitro-safety",
+    "title": "In vitro safety “clinical trial” of the cardiac liability of hydroxychloroquine and azithromycin as COVID19 polytherapy",
+    "date": "2021-05-01"
+  },
+  {
+    "slug": "in-vivo-estimation",
+    "title": "In vivo estimation of elastic heterogeneity in an infarcted human heart",
+    "date": "2018-5-17"
+  },
+  {
+    "slug": "insights-from",
+    "title": "Insights from electromechanical simulations to assess omecamtiv mecarbil efficacy in heart failure",
+    "date": "2025-8-19"
+  },
+  {
+    "slug": "integration-of",
+    "title": "Integration of Electrophysiological and Mechanical Biomarkers in Cardiac Risk Assessment Models",
+    "date": "2025-6-4"
+  },
+  {
+    "slug": "mechanical-load-inhibits",
+    "title": "Mechanical load inhibits cancer growth in mouse and human hearts",
+    "date": "2026-4-23"
+  },
+  {
+    "slug": "omecamtiv-mecarbil-improves",
+    "title": "Omecamtiv Mecarbil Improves Contraction Behaviour in a 3D Electromechanical Tissue Model of Heart Failure",
+    "date": "2022-12-31"
+  },
+  {
+    "slug": "patient-specific-computational-modeling",
+    "title": "Patient-specific computational modeling of cardiac mechanics",
+    "date": "2018-01-01"
+  },
+  {
+    "slug": "pulse:-a-python",
+    "title": "pulse: A python package based on FEniCS for solving problems in cardiac mechanics",
+    "date": "2019-9-24"
+  },
+  {
+    "slug": "regional-left-ventricular",
+    "title": "Regional Left Ventricular Fiber Stress Analysis for Cardiac Resynchronization Therapy Response",
+    "date": "2023-02-01"
+  },
+  {
+    "slug": "simcardems:-a-fenics-based",
+    "title": "simcardems: A FEniCS-based cardiac electro-mechanics solver",
+    "date": "2023-01-09"
+  },
+  {
+    "slug": "smart-spatial-modeling",
+    "title": "SMART: Spatial Modeling Algorithms for Reaction and Transport",
+    "date": "2023-12-06"
+  },
+  {
+    "slug": "spatial-modeling-algorithms",
+    "title": "Spatial modeling algorithms for reactions and transport (SMART) in biological cells",
+    "date": "2024-5-24"
+  },
+  {
+    "slug": "statistical-atlas-based",
+    "title": "Statistical Atlas-Based Surrogate Model of Biventricular Wall Mechanics",
+    "date": "2026-01-07"
+  },
+  {
+    "slug": "the-fenics",
+    "title": "The FEniCS Project",
+    "date": "2026-06-30"
+  },
+  {
+    "slug": "the-fenics-project:-the",
+    "title": "The FEniCS Project: The FEniCS 2024 Conference",
+    "date": "2026-3-2"
+  },
+  {
+    "slug": "the-impact-of-mechano",
+    "title": "The Impact of Mechano-Electric Feedback on Drug-and Stretch-Induced Arrhythmia Using a Computational Model of Cardiac Electromechanics",
+    "date": "2024-3-1"
+  },
+  {
+    "slug": "validating-the-arrhythmogenic",
+    "title": "Validating the Arrhythmogenic Potential of High-, Intermediate-, and Low-Risk Drugs in a Human-Induced Pluripotent Stem Cell-Derived Cardiac Microphysiological System",
+    "date": "2022-07-29"
+  },
+  {
+    "slug": "wavelet-techniques-in",
+    "title": "Wavelet Techniques in Medical Imaging: Classification of UltraSound Images using the Windowed Scattering Transform",
+    "date": "2014-06-01"
+  }
+]

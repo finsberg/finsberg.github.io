@@ -1,0 +1,47 @@
+---
+import type { Publication } from '../lib/openalex';
+import { displayAuthors } from '../lib/pubdisplay';
+
+interface Props { pub: Publication; showYear?: boolean }
+const { pub, showYear = false } = Astro.props;
+const authors = displayAuthors(pub.authors);
+const search = [pub.title, pub.authors.map((a) => a.name).join(' '), pub.venue ?? '', String(pub.year)].join(' ').toLowerCase();
+const isPreprint = pub.kind === 'preprint';
+---
+<li class="pub" data-kind={pub.kind} data-search={search}>
+  {showYear && <span class="y">{pub.year}</span>}
+  <div>
+    <a class="title serif" href={`/publication/${pub.slug}/`}>{pub.title}</a>
+    {authors.length > 0 && (
+      <div class="authors">
+        {authors.map((a, i) => (
+          <>{i > 0 && ', '}{'more' in a ? <span class="muted">+{a.more} more</span> : a.isMe ? <strong>{a.name}</strong> : a.name}</>
+        ))}
+      </div>
+    )}
+    <div class="meta">
+      {pub.venue && <i>{pub.venue}</i>}
+      {isPreprint && <span class="badge">preprint</span>}
+      {pub.pdf && <a class="btn" href={pub.pdf}>PDF</a>}
+      {pub.doi && <a class="btn" href={`https://doi.org/${pub.doi}`}>DOI</a>}
+      {!pub.doi && <a class="btn" href={pub.url}>Link</a>}
+      {pub.preprintUrl && <a class="btn" href={pub.preprintUrl}>Preprint</a>}
+      {pub.code && <a class="btn" href={pub.code}>Code</a>}
+      {pub.citations > 0 && <span class="cites">{pub.citations} citation{pub.citations === 1 ? '' : 's'}</span>}
+    </div>
+  </div>
+</li>
+<style>
+  .pub { list-style: none; display: grid; grid-template-columns: 1fr; gap: 16px; padding: 16px 0; border-top: 1px solid var(--line); }
+  .pub:has(.y) { grid-template-columns: 56px 1fr; }
+  .y { color: var(--muted); font-variant-numeric: tabular-nums; padding-top: 2px; }
+  .title { font-size: 18px; line-height: 1.35; color: var(--ink); text-decoration: none; display: block; }
+  .title:hover { color: var(--accent); }
+  .authors { font-size: 14px; color: var(--muted); margin-top: 3px; }
+  .authors strong { color: var(--ink); font-weight: 600; }
+  .meta { font-size: 14px; color: var(--muted); margin-top: 4px; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+  .meta i { margin-right: 4px; }
+  .meta .btn { margin-right: 0; }
+  .cites { font-size: 12px; }
+  .badge { margin-left: 0; }
+</style>

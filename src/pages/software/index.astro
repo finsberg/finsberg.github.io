@@ -1,0 +1,16 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import SoftwareGroup from '../../components/SoftwareGroup.astro';
+import { getRepos } from '../../lib/github';
+import { allGroups, loadGroups } from '../../lib/software';
+
+const software = await getCollection('software', (e) => !(import.meta.env.PROD && e.data.draft));
+const repos = await getRepos(software.map((s) => s.data.repo));
+const rows = allGroups(software, loadGroups());
+---
+<Base title="Software" wide description="Open-source scientific software for cardiac modelling and FEniCSx.">
+  <h1>Software</h1>
+  <p class="lead">Open-source packages I develop and maintain, mostly for cardiac modelling with <a href="https://fenicsproject.org">FEniCSx</a>. More on <a href="https://github.com/finsberg">GitHub</a>.</p>
+  {rows.map((r) => <SoftwareGroup group={r.group} entries={r.entries} repos={repos} />)}
+</Base>
