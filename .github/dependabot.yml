@@ -11,3 +11,8 @@ updates:
     groups:
       astro:
         patterns: ["astro", "@astrojs/*"]
+    ignore:
+      # @astrojs/check 0.9.x only supports TypeScript 5 or 6 as a peer dependency.
+      # Remove this once a release of @astrojs/check accepts TypeScript 7.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
