@@ -258,3 +258,8 @@ export function getAuthorStats(opts: Pick<GetOpts, 'fetchImpl' | 'dir' | 'log' |
   if (useMemo) memoStats = run;
   return run;
 }
+
+/** Publications tagged (via overrides `projects:`) with a project id, newest first. */
+export function projectPublications(pubs: Publication[], projectId: string): Publication[] {
+  return pubs.filter((p) => p.projects.includes(projectId)).sort((a, b) => b.date.localeCompare(a.date));
+}

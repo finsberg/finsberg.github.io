@@ -1,0 +1,52 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import SoftwareCard from '../../components/SoftwareCard.astro';
+import PublicationItem from '../../components/PublicationItem.astro';
+import { getRepos } from '../../lib/github';
+import { getPublications, projectPublications } from '../../lib/openalex';
+
+export async function getStaticPaths() {
+  const projects = await getCollection('projects', (p) => !(import.meta.env.PROD && p.data.draft));
+  return projects.map((project) => ({ params: { id: project.id }, props: { project } }));
+}
+const { project } = Astro.props;
+const d = project.data;
+const { Content } = await render(project);
+const allSoftware = await getCollection('software', (e) => !(import.meta.env.PROD && e.data.draft));
+const software = allSoftware.filter((s) => s.data.projects.includes(project.id));
+const repos = await getRepos(allSoftware.map((s) => s.data.repo));
+const pubs = projectPublications(await getPublications(), project.id);
+---
+<Base title={d.title} description={d.short}>
+  <p class="muted crumbs"><a href="/projects/">Research</a> · {d.status === 'active' ? 'Current project' : 'Completed project'}</p>
+  <h1>{d.title}</h1>
+  <p class="lead">{d.short}</p>
+  <dl class="facts">
+    {d.period && <><dt>Period</dt><dd>{d.period}</dd></>}
+    {d.partners.length > 0 && <><dt>Partners</dt><dd>{d.partners.join(', ')}</dd></>}
+    {d.funding && <><dt>Funding</dt><dd>{d.funding}</dd></>}
+    {d.url && <><dt>Website</dt><dd><a href={d.url}>{new URL(d.url).hostname.replace(/^www\./, '')}</a></dd></>}
+  </dl>
+  <div class="prose"><Content /></div>
+  {software.length > 0 && (
+    <section class="related-software">
+      <h2>Software</h2>
+      <div class="grid">{software.map((s) => <SoftwareCard entry={s} info={repos[s.data.repo]} />)}</div>
+    </section>
+  )}
+  {pubs.length > 0 && (
+    <section class="related-publications">
+      <h2>Publications</h2>
+      <ul>{pubs.map((p) => <PublicationItem pub={p} showYear />)}</ul>
+    </section>
+  )}
+</Base>
+<style>
+  .crumbs { font-size: 14px; margin: 24px 0 4px; }
+  .facts { display: grid; grid-template-columns: max-content 1fr; gap: 4px 20px; font-size: 15px; margin: 20px 0 28px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+  ul { padding: 0; }
+</style>

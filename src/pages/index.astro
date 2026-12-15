@@ -1,6 +1,88 @@
 ---
+import { getCollection, getEntry } from 'astro:content';
+import { Image } from 'astro:assets';
 import Base from '../layouts/Base.astro';
+import Trace from '../components/Trace.astro';
+import SoftwareGroup from '../components/SoftwareGroup.astro';
+import PublicationItem from '../components/PublicationItem.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import TalkItem from '../components/TalkItem.astro';
+import photo from '../assets/profile.png';
+import { getRepos } from '../lib/github';
+import { getAuthorStats, getPublications } from '../lib/openalex';
+import { homepageGroups, loadGroups } from '../lib/software';
+import { byDateDesc } from '../lib/talks';
+
+const notDraft = (e: { data: { draft?: boolean } }) => !(import.meta.env.PROD && e.data.draft);
+const site = (await getEntry('site', 'site'))!.data;
+const software = await getCollection('software', notDraft);
+const repos = await getRepos(software.map((s) => s.data.repo));
+const rows = homepageGroups(software, loadGroups());
+const pubs = await getPublications();
+const stats = await getAuthorStats();
+const recent = [...pubs.filter((p) => p.featured), ...pubs.filter((p) => !p.featured)].slice(0, 5);
+const projects = (await getCollection('projects', notDraft)).filter((p) => p.data.status === 'active').sort((a, b) => a.data.order - b.data.order);
+const talks = (await getCollection('talks', notDraft)).sort(byDateDesc).slice(0, 3);
+const links = [
+  { label: 'Google Scholar', href: site.links.scholar },
+  { label: 'GitHub', href: site.links.github },
+  { label: 'ORCID', href: site.links.orcid },
+  { label: 'LinkedIn', href: site.links.linkedin },
+  ...(site.email ? [{ label: 'Email', href: `mailto:${site.email}` }] : []),
+];
 ---
-<Base title="Henrik Finsberg">
-  <h1>Henrik Finsberg</h1>
+<Base title={site.name} wide>
+  <section class="intro">
+    <Image src={photo} alt={site.name} width={340} densities={[1, 2]} class="photo" loading="eager" fetchpriority="high" />
+    <div>
+      <h1>{site.name}</h1>
+      <p class="role">{site.role}</p>
+      <p class="lead statement">{site.statement}</p>
+      <p class="links">
+        {links.map((l) => <a href={l.href}>{l.label}</a>)}
+        <a class="about" href="/about/">About me →</a>
+      </p>
+    </div>
+  </section>
+  <Trace />
+
+  <section id="home-software">
+    <div class="section-head"><h2>Software</h2><a href="/software/">All software →</a></div>
+    {rows.map((r) => <SoftwareGroup group={r.group} entries={r.featured} rest={r.rest} repos={repos} heading="h3" />)}
+  </section>
+
+  <section id="home-publications" class="narrow">
+    <div class="section-head">
+      <h2>Recent publications</h2>
+      <a href="/publications/">{stats.citations > 0 && `${stats.citations} citations · h-index ${stats.hIndex} · `}All {pubs.length} →</a>
+    </div>
+    <ul class="plain">{recent.map((p) => <PublicationItem pub={p} showYear />)}</ul>
+  </section>
+
+  <section id="home-projects">
+    <div class="section-head"><h2>Research projects</h2><a href="/projects/">All projects →</a></div>
+    <div class="cards">{projects.map((p) => <ProjectCard id={p.id} {...p.data} />)}</div>
+  </section>
+
+  <section id="home-talks" class="narrow">
+    <div class="section-head"><h2>Recent talks</h2><a href="/talks/">All talks →</a></div>
+    <ul class="plain">{talks.map((t) => <TalkItem talk={t} />)}</ul>
+  </section>
 </Base>
+<style>
+  .intro { display: grid; grid-template-columns: 170px 1fr; gap: 40px; align-items: center; padding: 40px 0 0; max-width: 860px; }
+  .photo { width: 170px; height: 170px; object-fit: cover; object-position: top; border-radius: 50%; }
+  .role { color: var(--muted); margin: 0 0 14px; }
+  .statement { font-size: 21px; line-height: 1.45; margin: 0; }
+  .links { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 14px; }
+  .links a { text-decoration: none; border-bottom: 1px solid currentColor; }
+  .links .about { color: var(--muted); border-bottom-color: transparent; }
+  .links .about:hover { color: var(--ink); }
+  .narrow { max-width: 860px; }
+  .plain { padding: 0; margin: 0; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; }
+  @media (max-width: 640px) {
+    .intro { grid-template-columns: 1fr; gap: 20px; padding-top: 16px; }
+    .photo { width: 120px; height: 120px; }
+  }
+</style>

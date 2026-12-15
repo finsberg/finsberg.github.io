@@ -76,7 +76,6 @@ export const siteSchema = z.object({
   shortName: z.string(),
   role: z.string(),
   statement: z.string(),
-  photo: z.string(),
   email: z.string().nullish(),
   links: z.object({
     scholar: z.string().url(),

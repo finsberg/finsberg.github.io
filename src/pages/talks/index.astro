@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import TalkItem from '../../components/TalkItem.astro';
+import { byDateDesc } from '../../lib/talks';
+
+const talks = (await getCollection('talks', (t) => !(import.meta.env.PROD && t.data.draft))).sort(byDateDesc);
+const years = [...new Set(talks.map((t) => t.data.date.getUTCFullYear()))];
+---
+<Base title="Talks" description="Talks and seminars by Henrik Finsberg.">
+  <h1>Talks</h1>
+  <p class="lead">Conference talks, seminars and workshops.</p>
+  {years.map((y) => (
+    <section>
+      <h2 class="year">{y}</h2>
+      <ul>{talks.filter((t) => t.data.date.getUTCFullYear() === y).map((t) => <TalkItem talk={t} />)}</ul>
+    </section>
+  ))}
+</Base>
+<style>
+  ul { padding: 0; margin: 0; }
+  .year { font-size: 22px; margin: 36px 0 4px; color: var(--muted); }
+</style>

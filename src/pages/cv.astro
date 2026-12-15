@@ -1,0 +1,30 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const page = (await getEntry('pages', 'cv'))!;
+const { Content } = await render(page);
+---
+<Base title="CV" description="Curriculum vitae of Henrik Finsberg.">
+  <div class="cv-head">
+    <h1>Curriculum Vitae</h1>
+    <button type="button" class="btn print" onclick="window.print()">Print / save as PDF</button>
+  </div>
+  <div class="prose cv"><Content /></div>
+</Base>
+<style>
+  .cv-head { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; }
+  .print { cursor: pointer; background: none; }
+  .cv :global(h3) { font-size: 22px; margin: 40px 0 10px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+  .cv :global(ul) { padding-left: 0; list-style: none; }
+  .cv :global(ul > li) { margin: 10px 0; padding-left: 16px; border-left: 2px solid var(--line); }
+  .cv :global(ul ul) { margin: 4px 0; }
+  .cv :global(ul ul > li) { border-left: none; padding-left: 0; color: var(--muted); font-size: 15px; }
+  @media print {
+    :global(.site-header), :global(.site-footer), :global(.skip), .print { display: none !important; }
+    :global(body) { background: #fff; color: #000; font-size: 11pt; }
+    :global(a) { color: #000; text-decoration: none; }
+    .cv :global(h3) { break-after: avoid; }
+    .cv :global(li) { break-inside: avoid; }
+  }
+</style>

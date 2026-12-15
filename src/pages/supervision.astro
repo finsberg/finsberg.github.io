@@ -1,0 +1,52 @@
+---
+import { getCollection, getEntry } from 'astro:content';
+import { markCurrent } from '../lib/badges';
+import Base from '../layouts/Base.astro';
+
+const page = (await getEntry('pages', 'supervision'))!;
+const studentsHtml = markCurrent(page.rendered?.html ?? '');
+const masters = (await getCollection('masterProjects')).filter((m) => m.data.open).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const teaching = await getCollection('teaching');
+const span = (ys: number[]) => (ys.length > 1 ? `${Math.min(...ys)}–${Math.max(...ys)}` : String(ys[0]));
+---
+<Base title="Supervision" description="PhD and master students supervised by Henrik Finsberg, open master projects, and past teaching.">
+  <h1>Supervision</h1>
+  <p class="lead">I supervise PhD and master students at Simula and the University of Oslo. Interested in a project? See the open master projects below, or get in touch.</p>
+
+  <h2 class="section">Supervision</h2>
+  <div class="prose students" set:html={studentsHtml}></div>
+
+  <h2 class="section">Open master projects</h2>
+  <div class="grid">
+    {masters.map((m) => (
+      <article class="mp-card">
+        <a class="mp-title serif" href={m.data.url}>{m.data.title}</a>
+        <p>{m.data.summary}</p>
+        <small>Co-supervised with {m.data.cosupervisors.join(', ')}</small>
+      </article>
+    ))}
+  </div>
+
+  <h2 class="section" id="teaching">Past teaching</h2>
+  <ul class="teaching">
+    {teaching.map((t) => (
+      <li>
+        <strong>{t.data.url ? <a href={t.data.url}>{t.data.title}</a> : t.data.title}</strong>
+        <span class="muted"> · {t.data.institution} · {span(t.data.years)}</span>
+      </li>
+    ))}
+  </ul>
+</Base>
+<style>
+  .section { font-size: 28px; }
+  .students :global(h2) { font-size: 20px; margin: 28px 0 8px; color: var(--muted); }
+  .students :global(ul) { padding-left: 20px; }
+  .students :global(li) { margin: 6px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+  .mp-card { padding: 18px 20px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); }
+  .mp-title { font-size: 19px; line-height: 1.3; color: var(--ink); text-decoration: none; display: block; margin-bottom: 6px; }
+  .mp-title:hover { color: var(--accent); }
+  .mp-card p { margin: 0 0 8px; font-size: 15px; color: var(--muted); line-height: 1.5; }
+  .mp-card small { font-size: 12px; color: var(--muted); }
+  .teaching { padding-left: 20px; }
+</style>

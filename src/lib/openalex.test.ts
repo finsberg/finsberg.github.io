@@ -158,3 +158,12 @@ describe('getPublications', () => {
     expect([...dates].sort().reverse()).toEqual(dates);
   });
 });
+
+import { projectPublications } from './openalex';
+describe('projectPublications', () => {
+  it('returns publications tagged with the project, newest first', () => {
+    const pubs = [base({ id: 'a', date: '2020-01-01', projects: ['identiphy'] }), base({ id: 'b', date: '2022-01-01', projects: ['identiphy', 'x'] }), base({ id: 'c', projects: [] })];
+    expect(projectPublications(pubs, 'identiphy').map((p) => p.id)).toEqual(['b', 'a']);
+    expect(projectPublications(pubs, 'none')).toEqual([]);
+  });
+});
