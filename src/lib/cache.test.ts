@@ -9,7 +9,7 @@ const tmp = () => mkdtempSync(join(tmpdir(), 'cache-'));
 describe('withCache', () => {
   it('writes cache on success', async () => {
     const dir = tmp();
-    const res = await withCache('x', async () => ({ b: 2, a: 1 }), { fallback: {}, dir });
+    const res = await withCache('x', async () => ({ b: 2, a: 1 }), { fallback: { b: 0, a: 0 }, dir });
     expect(res).toEqual({ data: { b: 2, a: 1 }, source: 'live' });
     expect(JSON.parse(readFileSync(join(dir, 'x.json'), 'utf8'))).toEqual({ a: 1, b: 2 });
   });
