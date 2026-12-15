@@ -1,6 +1,6 @@
 ---
 title: fenics_beat
-repo: finsberg/fenics_beat
+repo: finsberg/fenics-beat
 group: legacy
 order: 2
 projects: [simcardiotest]

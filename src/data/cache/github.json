@@ -1,0 +1,41 @@
+{
+  "ComputationalPhysiology/ap_features": {
+    "description": "Package to compute features of traces from action potential models",
+    "homepage": "https://computationalphysiology.github.io/ap_features/",
+    "latestRelease": {
+      "date": "2026-01-14T10:09:26Z",
+      "tag": "v2026.0.0",
+      "url": "https://github.com/ComputationalPhysiology/ap_features/releases/tag/v2026.0.0"
+    },
+    "pushedAt": "2026-12-14T20:25:11Z",
+    "repo": "ComputationalPhysiology/ap_features",
+    "stars": 8,
+    "url": "https://github.com/ComputationalPhysiology/ap_features"
+  },
+  "ComputationalPhysiology/crossbridge": {
+    "description": "Cardiac Crossbridge models",
+    "homepage": "https://computationalphysiology.github.io/crossbridge/",
+    "latestRelease": {
+      "date": "2026-12-13T08:17:51Z",
+      "tag": "v0.9.0",
+      "url": "https://github.com/ComputationalPhysiology/crossbridge/releases/tag/v0.9.0"
+    },
+    "pushedAt": "2026-12-13T08:17:43Z",
+    "repo": "ComputationalPhysiology/crossbridge",
+    "stars": 0,
+    "url": "https://github.com/ComputationalPhysiology/crossbridge"
+  },
+  "ComputationalPhysiology/mps": {
+    "description": "Tools for working with mps files",
+    "homepage": "https://computationalphysiology.github.io/mps",
+    "latestRelease": {
+      "date": "2026-12-02T16:41:06Z",
+      "tag": "v2027.0.0",
+      "url": "https://github.com/ComputationalPhysiology/mps/releases/tag/v2027.0.0"
+    },
+    "pushedAt": "2026-12-14T20:25:20Z",
+    "repo": "ComputationalPhysiology/mps",
+    "stars": 4,
+    "url": "https://github.com/ComputationalPhysiology/mps"
+  }
+}
