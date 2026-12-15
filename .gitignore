@@ -1,7 +1,9 @@
 _site/
+actions-runner/
 .bundle/
 .jekyll-metadata
 Gemfile.lock
 markdown_generator
 .DS_Store
 venv
+.superpowers/
