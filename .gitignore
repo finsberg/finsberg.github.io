@@ -8,5 +8,5 @@ markdown_generator
 venv
 .superpowers/
 node_modules/
-dist/
+/dist/
 .astro/
