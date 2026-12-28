@@ -20,7 +20,7 @@
     "@types/js-yaml": "^4.0.9",
     "@types/node": "^26.6.12",
     "js-yaml": "^5.6.1",
-    "node-html-parser": "^9.0.22",
+    "node-html-parser": "^9.0.23",
     "typescript": "^6.0.3",
     "vitest": "^5.1.2"
   }
